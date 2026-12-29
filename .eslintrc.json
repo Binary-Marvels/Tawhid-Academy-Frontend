@@ -1,0 +1,27 @@
+{
+  "extends": ["next/core-web-vitals", "airbnb", "airbnb-typescript"],
+  "parserOptions": {
+    "project": "./tsconfig.json"
+  },
+  "rules": {
+    "react/jsx-props-no-spreading": "off",
+    "no-param-reassign": "off",
+    "@typescript-eslint/indent": "off",
+    "@typescript-eslint/quotes": "off",
+    "@typescript-eslint/return-await": "off",
+    "linebreak-style": "off",
+    "no-underscore-dangle": [
+      "error",
+      {
+        "allow": ["_count"]
+      }
+    ]
+  },
+  "env": {
+    "browser": true,
+    "worker": true
+  },
+  "globals": {
+    "self": "readonly"
+  }
+}
