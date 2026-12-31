@@ -52,7 +52,7 @@ function SummaryPanel({
           <StatRow
             label="Correct Answers"
             value={correctCount}
-            valueColor="#029385"
+            valueColor="#F1AB16"
           />
           <StatRow
             label="Incorrect Answers"
@@ -85,12 +85,12 @@ function SummaryPanel({
       <div className="h-px bg-[#EEEFEF]" />
 
       <div className="flex items-center gap-3">
-        <div className="w-[52px] h-[52px] rounded-[10px] bg-[#0293850D] flex items-center justify-center border-solid border-[0.5px] border-[#02938533]">
+        <div className="w-[52px] h-[52px] rounded-[10px] bg-[#F1AB160D] flex items-center justify-center border-solid border-[0.5px] border-[#F1AB1633]">
           <Image src="/assets/icons/performanceIcon.svg" preview={false} height={28} width={22} />
         </div>
         <div className="flex flex-col gap-1">
           <div className="text-[13px] leading-[16px] font-medium">Performance</div>
-          <div className="text-[12px] leading-[16px] font-semibold text-[#029385]">
+          <div className="text-[12px] leading-[16px] font-semibold text-[#F1AB16]">
             Great Job! You passes the quiz.
           </div>
           <div className="text-[12px] leading-[12px] font-normal text-[#8E8E93]">

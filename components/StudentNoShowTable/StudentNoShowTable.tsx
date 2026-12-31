@@ -523,7 +523,7 @@ function StudentNoShowTable() {
           <div className="flex justify-start items-center gap-1">
             <span>
               <LeftOutlined
-                className="text-primary_color !text-[16px] cursor-pointer"
+                className="text-[#F1AB16] !text-[16px] cursor-pointer"
                 onClick={() => router.back()}
               />
             </span>

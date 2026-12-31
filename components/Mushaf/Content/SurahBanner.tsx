@@ -11,12 +11,12 @@ import useMushafTranslations from '../../../hooks/useMushafTranslations';
 import useMushafStore, { selectReadingTranslationId } from '../../../store/mushafStore';
 import useMushafAudioButton from '../../../hooks/useMushafAudioButton';
 
-const PILL_BUTTON = '!h-[30px] !flex !items-center !gap-0 !px-[14px] !py-[6px] !bg-white !border-[1px] !border-solid !border-[#E2E8F0] hover:!border-[#E2E8F0] !rounded-full !shadow-none !text-[14px] !leading-[16px] !font-bold !text-[#008484] hover:!text-[#008484]';
+const PILL_BUTTON = '!h-[30px] !flex !items-center !gap-0 !px-[14px] !py-[6px] !bg-white !border-[1px] !border-solid !border-[#E2E8F0] hover:!border-[#E2E8F0] !rounded-full !shadow-none !text-[14px] !leading-[16px] !font-bold !text-[#F1AB16] hover:!text-[#F1AB16]';
 
 const modeButton = (isActive: boolean) => `!flex-1 !h-[30px] !flex !items-center !justify-center !gap-0 !px-[14px] !border-[1px] !border-solid !rounded-full !shadow-none !text-[14px] !leading-[16px] !font-bold ${
   isActive
-    ? '!bg-[#008484] hover:!bg-[#008484] !border-[#008484] hover:!border-[#008484] !text-white hover:!text-white'
-    : '!bg-white hover:!bg-white !border-[#E2E8F0] hover:!border-[#E2E8F0] !text-[#008484] hover:!text-[#008484]'
+    ? '!bg-[#F1AB16] hover:!bg-[#F1AB16] !border-[#F1AB16] hover:!border-[#F1AB16] !text-white hover:!text-white'
+    : '!bg-white hover:!bg-white !border-[#E2E8F0] hover:!border-[#E2E8F0] !text-[#F1AB16] hover:!text-[#F1AB16]'
 }`;
 
 function SurahBanner({
@@ -104,7 +104,7 @@ function SurahBanner({
               }`}
             >
               <span className="min-w-0 truncate">{option.name}</span>
-              {isShown && <CheckOutlined className="shrink-0 text-[12px] text-[#008484]" />}
+              {isShown && <CheckOutlined className="shrink-0 text-[12px] text-[#F1AB16]" />}
             </button>
           );
         }) : (
@@ -117,7 +117,7 @@ function SurahBanner({
       <Button
         type="text"
         onClick={openTranslationList}
-        className="!mt-[8px] !h-[36px] !flex !items-center !justify-start !gap-0 !px-[10px] !border-0 !shadow-none !bg-transparent hover:!bg-[#F1F5F9] !text-[14px] !leading-[18px] !font-semibold !text-[#008484] hover:!text-[#008484]"
+        className="!mt-[8px] !h-[36px] !flex !items-center !justify-start !gap-0 !px-[10px] !border-0 !shadow-none !bg-transparent hover:!bg-[#F1F5F9] !text-[14px] !leading-[18px] !font-semibold !text-[#F1AB16] hover:!text-[#F1AB16]"
       >
         <SettingOutlined className="text-[16px]" />
         <span className="pl-[10px]">Select Translations</span>

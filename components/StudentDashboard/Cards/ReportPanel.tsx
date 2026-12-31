@@ -12,7 +12,7 @@ function CompletedCheckIcon({ size }: { size: number }) {
     <div
       className="flex items-center justify-center shrink-0"
       style={{
-        width: size, height: size, borderRadius: '50%', background: '#029385',
+        width: size, height: size, borderRadius: '50%', background: '#067460',
       }}
     >
       <CheckOutlined style={{ fontSize: Math.round(size / 2), color: '#FFFFFF' }} />
@@ -88,7 +88,7 @@ function ReportPanel({
       style={{ border: '1px solid rgba(142, 142, 147, 0.2)' }}
     >
       <div className="w-full flex items-center gap-2 flex-nowrap">
-        <BarChartOutlined style={{ color: '#029385', fontSize: 20 }} />
+        <BarChartOutlined style={{ color: '#F1AB16', fontSize: 20 }} />
         <span
           className="font-bold text-[18px] leading-[16px] text-black whitespace-nowrap"
           style={{ fontFamily: 'Roboto, sans-serif' }}
@@ -104,16 +104,16 @@ function ReportPanel({
             size={90}
             strokeWidth={9}
             showInfo={false}
-            trailColor="rgba(2, 147, 133, 0.1)"
+            trailColor="rgba(6, 116, 96, 0.1)"
             strokeColor="#F79029"
             percent={totalCount ? ((completedCount + inProgressCount) / totalCount) * 100 : 0}
             success={{
               percent: totalCount ? (completedCount / totalCount) * 100 : 0,
-              strokeColor: '#029385',
+              strokeColor: '#067460',
             }}
           />
           <div className="absolute inset-0 flex items-center justify-center">
-            <span style={{ color: '#029385', fontWeight: 700, fontSize: 20 }}>
+            <span style={{ color: '#F1AB16', fontWeight: 700, fontSize: 20 }}>
               {overallPercent}
               %
             </span>
@@ -129,7 +129,7 @@ function ReportPanel({
             {itemLabel}
             {' Completed'}
           </p>
-          <p className="m-0 font-bold text-[16px] leading-[16px]" style={{ color: '#029385' }}>
+          <p className="m-0 font-bold text-[16px] leading-[16px]" style={{ color: '#F1AB16' }}>
             {getCompletionMessage(overallPercent)}
           </p>
         </div>
@@ -139,7 +139,7 @@ function ReportPanel({
         className="w-full flex flex-col gap-[15px] rounded-[10px] p-[13px]"
         style={{ border: '1px solid rgba(142, 142, 147, 0.2)' }}
       >
-        <StatRow color="#029385" label="Completed" value={completedCount} checked />
+        <StatRow color="#067460" label="Completed" value={completedCount} checked />
         <StatRow color="#F79029" label="In Progress" value={inProgressCount} />
 
         <div className="w-full flex items-center justify-between gap-2">

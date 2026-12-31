@@ -54,7 +54,7 @@ export default function StartSessionBtnCalendar({ slotData }: { slotData: any })
   return (
     <div className="flex gap-4 items-center">
       <Button
-        className="bg-[#029385] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors"
+        className="bg-[#F1AB16] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors"
         onClick={() => mutate()}
         loading={isLoading}
       >

@@ -96,7 +96,7 @@ function TeachersRatingCards({ selectedTeacher }: { selectedTeacher: number | un
                 src={img}
                 className="shrink-0 self-start tabletminSm:self-auto"
                 style={{
-                  backgroundColor: '#0d9488',
+                  backgroundColor: '#F1AB16',
                   flexShrink: 0,
                   fontWeight: 600,
                   fontSize: 13,
@@ -106,7 +106,7 @@ function TeachersRatingCards({ selectedTeacher }: { selectedTeacher: number | un
               <Avatar
                 size={38}
                 style={{
-                  backgroundColor: '#0d9488',
+                  backgroundColor: '#F1AB16',
                   flexShrink: 0,
                   fontWeight: 600,
                   fontSize: 13,

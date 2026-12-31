@@ -22,11 +22,11 @@ function JourneyCard({
   tone?: 'teal' | 'red';
   highlight?: boolean;
 }) {
-  const color = tone === 'teal' ? 'text-[#0E8C7B]' : tone === 'red' ? 'text-[#B5655A]' : 'text-[#0F2A27]';
+  const color = tone === 'teal' ? 'text-[#F1AB16]' : tone === 'red' ? 'text-[#B5655A]' : 'text-[#0F2A27]';
   return (
     <div
       className={`bg-white rounded-[12px] border border-[#E3EAE8] px-[22px] py-[30px] ${
-        highlight ? 'border-t-[3px] border-t-[#0E8C7B]' : ''
+        highlight ? 'border-t-[3px] border-t-[#F1AB16]' : ''
       } border-solid`}
     >
       <p className="text-[14px] text-[#4A5A57] mb-[16px]">{label}</p>
@@ -154,7 +154,7 @@ function StudentJourney({ overview }: { overview: RetentionOverview }) {
                       <button
                         type="button"
                         onClick={() => setDropsOf(m)}
-                        className="bg-transparent border-0 p-0 text-[#0E8C7B] text-[14px] cursor-pointer hover:underline whitespace-nowrap"
+                        className="bg-transparent border-0 p-0 text-[#F1AB16] text-[14px] cursor-pointer hover:underline whitespace-nowrap"
                       >
                         View drops
                       </button>

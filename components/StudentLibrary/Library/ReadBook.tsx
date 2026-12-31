@@ -253,7 +253,7 @@ function ReadBook() {
                   />
                 )}
                 onClick={() => bookmarkMutate()}
-                className="!flex !items-center !justify-center !px-[5px] !py-[2px] !bg-[#029385] hover:!bg-[#029385]"
+                className="!flex !items-center !justify-center !px-[5px] !py-[2px] !bg-[#F1AB16] hover:!bg-[#F1AB16]"
                 disabled={bookmarkLoading || isCurrentPageBookmarked}
               />
             </Tooltip>

@@ -26,9 +26,9 @@ function SurahInfoModal({ surah, onClose }: { surah: QuranChapter | null; onClos
                 type="text"
                 aria-label="Close"
                 onClick={onClose}
-                className="!w-[32px] !h-[32px] !min-w-0 !p-0 !gap-0 !flex !items-center !justify-center !shrink-0 !rounded-[8px] !border-0 !shadow-none !bg-[rgba(2,147,133,0.3)] hover:!bg-[rgba(2,147,133,0.3)]"
+                className="!w-[32px] !h-[32px] !min-w-0 !p-0 !gap-0 !flex !items-center !justify-center !shrink-0 !rounded-[8px] !border-0 !shadow-none !bg-[rgba(241, 171, 22,0.3)] hover:!bg-[rgba(241, 171, 22,0.3)]"
               >
-                <CloseOutlined className="text-[13px] text-[#029385]" />
+                <CloseOutlined className="text-[13px] text-[#F1AB16]" />
               </Button>
             </div>
 

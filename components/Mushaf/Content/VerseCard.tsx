@@ -49,7 +49,7 @@ function VerseCard({
         {/* Verse tool controls */}
         <div className="h-[16px] flex items-center gap-[15px] [&_.ant-image]:!flex [&_.ant-image]:!items-center [&_.ant-image-img]:!block [&_.anticon]:!flex [&_.anticon]:!items-center">
           {verse.isCompleted && (
-            <span className="w-[16px] h-[16px] flex items-center justify-center rounded-full bg-[#008484]">
+            <span className="w-[16px] h-[16px] flex items-center justify-center rounded-full bg-[#F1AB16]">
               <CheckOutlined className="text-[9px] text-white" />
             </span>
           )}
@@ -60,7 +60,7 @@ function VerseCard({
             onClick={audio.onClick}
           >
             {audio.isPlaying
-      ? <PauseOutlined className="text-[15px] text-[#008484]" />
+      ? <PauseOutlined className="text-[15px] text-[#F1AB16]" />
       : <Image preview={false} src="/assets/icons/play.svg" alt="" />}
           </Button>
           <BookmarkButton verseKey={verse.verseKey} verse={quranVerse} />
@@ -78,7 +78,7 @@ function VerseCard({
           <div className="w-full flex items-center justify-end gap-[20px] py-[5px]">
             {verse.arabicNumber && (
             <span
-              className={`${ARABIC_FONT} w-[28px] h-[28px] shrink-0 flex items-center justify-center rounded-full bg-[#F0FDFA] border-[1px] border-solid border-[#029385] text-[12px] leading-[16px] font-semibold tracking-[0.75px] text-[#029385]`}
+              className={`${ARABIC_FONT} w-[28px] h-[28px] shrink-0 flex items-center justify-center rounded-full bg-[#FEF8E9] border-[1px] border-solid border-[#F1AB16] text-[12px] leading-[16px] font-semibold tracking-[0.75px] text-[#F1AB16]`}
             >
               {verse.arabicNumber}
             </span>
@@ -114,7 +114,7 @@ function VerseCard({
 
           <Button
             onClick={onTafsir}
-            className="!h-[26px] !flex !items-center !gap-[5px] !px-[10px] !py-[4px] !bg-[#F0F9F9] hover:!bg-[#F0F9F9] !border-[1px] !border-solid !border-[#029385] hover:!border-[#029385] !rounded-full !shadow-none !text-[14px] !leading-[16px] !font-normal !text-[#008484] hover:!text-[#008484]"
+            className="!h-[26px] !flex !items-center !gap-[5px] !px-[10px] !py-[4px] !bg-[#FEF8E9] hover:!bg-[#FEF8E9] !border-[1px] !border-solid !border-[#F1AB16] hover:!border-[#F1AB16] !rounded-full !shadow-none !text-[14px] !leading-[16px] !font-normal !text-[#F1AB16] hover:!text-[#F1AB16]"
           >
             <Image preview={false} src="/assets/icons/tafsir.svg" alt="" />
             Tafsir

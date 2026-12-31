@@ -73,7 +73,7 @@ function RatingCard({ rating, onView, refetch }: RatingCardProps) {
       <div className="bg-[#F7F8FA] rounded-[10px] px-4 py-3">
         <div className="flex items-center justify-between gap-2 tablet:flex-col tablet:items-start">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-[36px] h-[36px] rounded-full bg-[#E8F5E9] flex items-center justify-center text-[#009688] font-bold text-[13px] shrink-0">
+            <div className="w-[36px] h-[36px] rounded-full bg-[#E8F5E9] flex items-center justify-center text-[#F1AB16] font-bold text-[13px] shrink-0">
               {studentName?.charAt(0)?.toUpperCase() || 'S'}
             </div>
             <div className="min-w-0">

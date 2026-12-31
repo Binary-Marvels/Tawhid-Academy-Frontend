@@ -11,7 +11,7 @@ import RecentProgressList from './RecentProgressList';
 import { mushafStudentProgress } from '../../../services/mushaf';
 
 const progressLabel = (percent?: number) => (
-  <span className="text-[22px] leading-[16px] font-bold text-[#029385]">{`${percent}%`}</span>
+  <span className="text-[22px] leading-[16px] font-bold text-[#F1AB16]">{`${percent}%`}</span>
 );
 
 // student progress tab for mushaf courses
@@ -82,15 +82,15 @@ const fixedVerseProgress: any = Number(verseProgress)?.toFixed(1);
             size={75}
             percent={fixedVerseProgress}
             strokeWidth={13}
-            strokeColor="#029385"
-            trailColor="rgba(2,147,133,0.1)"
+            strokeColor="#F1AB16"
+            trailColor="rgba(241, 171, 22,0.1)"
             format={progressLabel}
             className="shrink-0 m-[5px]"
           />
         </StatCard>
         <StatCard label="Ayahs Read" value={completedVerses} subText="of 6236 Ayahs">
           <StatIcon
-            color="#158972"
+            color="#F1AB16"
             icon={<Image preview={false} src="/assets/icons/ayah-read.svg" alt="" />}
           />
         </StatCard>

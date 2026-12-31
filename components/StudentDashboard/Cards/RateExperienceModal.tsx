@@ -96,7 +96,7 @@ export default function RateExperienceModal({ open, onClose }: RateExperienceMod
               style={{
                 width: '110px',
                 height: '32px',
-                border: isActive ? '1px solid #137451' : '1px solid #D1D1D6',
+                border: isActive ? '1px solid #F1AB16' : '1px solid #D1D1D6',
                 background: isActive ? 'rgba(19,116,81,0.08)' : '#FFFFFF',
               }}
             >
@@ -134,7 +134,7 @@ export default function RateExperienceModal({ open, onClose }: RateExperienceMod
           className="flex-1 rounded-[6px] transition-all duration-200"
           style={{
             height: '40px',
-            background: selected && feedback.trim() ? '#137451' : '#A0A0A0',
+            background: selected && feedback.trim() ? '#F1AB16' : '#A0A0A0',
             border: 'none',
           }}
           onClick={() => mutate({ selected, feedback })}

@@ -21,7 +21,7 @@ function HeaderDetail({ id, title }: { id: any; title: string }) {
 
   return (
     <div className="h-[70px] w-full flex flex-row justify-between items-center bg-[#FAFBFC] rounded-t-[15px] px-4">
-      <div className="flex flex-row gap-3 !text-primary_color !font-bold text-[15px]">
+      <div className="flex flex-row gap-3 !text-[#F1AB16] !font-bold text-[15px]">
         <LeftOutlined onClick={() => router.back()} />
         <span>{title?.replace(/_/g, ' ')}</span>
       </div>

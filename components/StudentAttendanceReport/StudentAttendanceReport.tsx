@@ -490,7 +490,7 @@ export default function StudentAttendanceReport() {
         <div
           className="flex w-full items-center gap-3 rounded-[10px] pb-[27px] pl-[20px] pr-[20px] pt-[29px]"
           style={{
-            background: 'rgba(21, 137, 114, 0.05)',
+            background: 'rgba(241, 171, 22, 0.05)',
             border: '1px solid rgba(134, 134, 134, 0.2)',
           }}
         >
@@ -499,12 +499,12 @@ export default function StudentAttendanceReport() {
             style={{
               width: 80,
               height: 80,
-              background: 'rgba(21, 137, 114, 0.1)',
+              background: 'rgba(241, 171, 22, 0.1)',
             }}
           >
             <CheckCircleOutlined
               style={{
-                color: '#158972',
+                color: '#F1AB16',
                 fontSize: 28,
               }}
             />
@@ -514,7 +514,7 @@ export default function StudentAttendanceReport() {
             <span
               className="font-roboto text-[22px] font-medium leading-[20px]"
               style={{
-                color: '#158972',
+                color: '#F1AB16',
               }}
             >
               Attendance directly impacts your learning progress.
@@ -523,7 +523,7 @@ export default function StudentAttendanceReport() {
             <span
               className="font-roboto text-[18px] font-normal leading-[22px] opacity-90"
               style={{
-                color: '#158972',
+                color: '#F1AB16',
               }}
             >
               Try to attend all classes on time to achieve the best results

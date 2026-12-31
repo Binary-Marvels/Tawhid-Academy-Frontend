@@ -48,7 +48,7 @@ interface TeacherEvaluationFormProps {
 
 // the shared TeacherSelect, sized and bordered like the antd fields beside it
 const TEACHER_SELECT_CLASS = [
-  '!p-0 !h-[40px] rounded-[8px] border-[#d9d9d9] hover:border-[#029385]',
+  '!p-0 !h-[40px] rounded-[8px] border-[#d9d9d9] hover:border-[#F1AB16]',
   '[&_.ant-select-selector]:!h-[38px] [&_.ant-select-selector]:!items-center',
   '[&_.ant-select-selector]:!px-[11px] [&_.ant-select-selector]:!text-[16px]',
   '[&_.ant-select-selection-placeholder]:!text-[16px] [&_.ant-select-selection-item]:!text-[16px]',
@@ -299,7 +299,7 @@ function TeacherEvaluationForm({
       destroyOnClose
       maskClosable={false}
       title={(
-        <span className="text-[18px] font-semibold text-[#029385]">
+        <span className="text-[18px] font-semibold text-[#F1AB16]">
           {isEdit ? 'Amend Monthly Evaluation' : 'New Monthly Evaluation'}
         </span>
       )}
@@ -323,7 +323,7 @@ function TeacherEvaluationForm({
             <Button onClick={onClose}>Cancel</Button>
             <Button
               type="primary"
-              className="!bg-[#029385]"
+              className="!bg-[#F1AB16]"
               loading={isSaving}
               disabled={!questions.length}
               onClick={handleSubmit}

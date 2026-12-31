@@ -88,16 +88,16 @@ function SummaryTableFilters({
       okButtonProps: {
         type: 'primary',
         style: {
-          backgroundColor: '#0755ba',
-          color: '#ffffff',
+          backgroundColor: '#F1AB16',
+          color: '#FFFFFF',
         },
       },
 
       cancelButtonProps: {
         type: 'default',
         style: {
-          borderColor: '#0755ba',
-          color: '#0755ba',
+          borderColor: '#F1AB16',
+          color: '#F1AB16',
         },
       },
     });
@@ -366,7 +366,7 @@ function SummaryTableFilters({
               <div className="flex justify-start items-center ">
                 <Tag
                   className="flex justify-center items-center h-[30px] text-[12px] px-[8px] font-semibold"
-                  color="#029385"
+                  color="#F1AB16"
                 >
                   {`${startDateRange} - ${endDateRange}`}
                 </Tag>

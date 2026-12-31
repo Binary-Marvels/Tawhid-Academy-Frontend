@@ -97,7 +97,7 @@ const CourseHeader = forwardRef<HTMLDivElement, CourseHeaderProps>(
             <div className="bg-white h-[40px] w-[40px] rounded-[5px] flex items-center justify-center p-1.5">
               <Image src="/assets/icons/lmsHeader.png" preview={false} />
             </div>
-            <p className="text-primary_color font-roboto font-bold text-[15px] leading-[25px]">
+            <p className="text-[#F1AB16] font-roboto font-bold text-[15px] leading-[25px]">
               Course
             </p>
           </div>

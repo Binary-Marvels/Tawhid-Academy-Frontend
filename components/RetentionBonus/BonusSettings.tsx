@@ -202,7 +202,7 @@ function BonusSettings({ canEdit }: { canEdit: boolean }) {
           >
             Add country
           </Button>
-          <Button type="primary" className="!bg-[#0E8C7B]" loading={save.isLoading} onClick={() => save.mutate(rules)}>
+          <Button type="primary" className="!bg-[#F1AB16]" loading={save.isLoading} onClick={() => save.mutate(rules)}>
             Save rules
           </Button>
         </div>
@@ -220,7 +220,7 @@ function BonusSettings({ canEdit }: { canEdit: boolean }) {
             <Button loading={refresh.isLoading} onClick={() => refresh.mutate()}>Refresh rates now</Button>
             <Button
               type="primary"
-              className="!bg-[#0E8C7B]"
+              className="!bg-[#F1AB16]"
               loading={saveRates.isLoading}
               onClick={() => saveRates.mutate(rates.map((r) => ({ currency: r.currency, ratePerPkr: manual[r.currency] ?? null })))}
             >

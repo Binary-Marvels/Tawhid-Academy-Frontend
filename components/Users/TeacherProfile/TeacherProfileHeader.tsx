@@ -33,7 +33,7 @@ function TeacherProfileHeader({ data }: Props) {
             style={{
               width: 120,
               height: 120,
-              border: '1px solid #029385',
+              border: '1px solid #F1AB16',
               boxShadow: '2px 2px 5px 2px rgba(0, 0, 0, 0.5)',
             }}
           >
@@ -55,8 +55,8 @@ function TeacherProfileHeader({ data }: Props) {
             size={120}
             icon={<UserOutlined />}
             style={{
-              backgroundColor: '#029385',
-              border: '1px solid #029385',
+              backgroundColor: '#F1AB16',
+              border: '1px solid #F1AB16',
               boxShadow: '2px 2px 5px 2px rgba(0, 0, 0, 0.5)',
             }}
           />
@@ -91,7 +91,7 @@ function TeacherProfileHeader({ data }: Props) {
                       .map((c) => c.title)
                       .join(', ')}
                   >
-                    <span className="text-[#029385] font-medium ml-[4px] cursor-pointer">
+                    <span className="text-[#F1AB16] font-medium ml-[4px] cursor-pointer">
                       +
                       {Courses.length - 2}
                       {' '}
@@ -146,7 +146,7 @@ function TeacherProfileHeader({ data }: Props) {
                       .map((l) => l?.label)
                       .join(', ')}
                   >
-                    <span className="text-[#029385] font-medium ml-[4px] cursor-pointer">
+                    <span className="text-[#F1AB16] font-medium ml-[4px] cursor-pointer">
                       +
                       {languages.length - 3}
                       {' '}

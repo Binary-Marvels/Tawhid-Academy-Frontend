@@ -151,20 +151,20 @@ export default function MushafSessionHeader({
                       <span className="text-[14px] leading-[12px] mobilelg:text-[12px] font-normal text-[#8E8E93]">
                         Progress:
                       </span>
-                      <span className="text-[15px] leading-[16px] mobilelg:text-[14px] font-medium text-[#029385]">
+                      <span className="text-[15px] leading-[16px] mobilelg:text-[14px] font-medium text-[#F1AB16]">
                         {`${progress}%`}
                       </span>
                     </div>
                     <Progress
                       percent={progress}
                       showInfo={false}
-                      strokeColor="#008484"
+                      strokeColor="#F1AB16"
                       trailColor="#F1F5F9"
                       size={['100%', 8]}
                       className="!m-0"
                     />
                   </div>
-                  <span className="ml-[25px] mobilelg:ml-[12px] shrink-0 px-[12px] py-[6px] mobilelg:px-[8px] rounded-[5px] border-[1px] border-solid border-[#13B23B] bg-[#F0FDFA] text-[14px] leading-[12px] mobilelg:text-[12px] font-normal text-[#13B23B] whitespace-nowrap">
+                  <span className="ml-[25px] mobilelg:ml-[12px] shrink-0 px-[12px] py-[6px] mobilelg:px-[8px] rounded-[5px] border-[1px] border-solid border-[#13B23B] bg-[#FEF8E9] text-[14px] leading-[12px] mobilelg:text-[12px] font-normal text-[#13B23B] whitespace-nowrap">
                     In progress
                   </span>
                 </div>

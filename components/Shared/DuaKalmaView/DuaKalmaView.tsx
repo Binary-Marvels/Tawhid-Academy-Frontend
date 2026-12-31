@@ -32,7 +32,7 @@ export type DuaKalmaItem = {
   status?: string | null;
 };
 
-const GREEN = '#0F8B6C';
+const GREEN = '#067460';
 const ORANGE = '#F7941D';
 const ARABIC_FONT = "'Amiri', 'Scheherazade New', serif";
 // Arabic starts smaller the longer it is, so long ones fit; A- / A+ move from there

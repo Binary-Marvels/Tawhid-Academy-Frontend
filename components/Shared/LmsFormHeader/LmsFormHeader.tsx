@@ -15,9 +15,9 @@ function LmsFormHeader({
       <div className="flex items-center gap-2">
         <LeftOutlined
           onClick={() => router.back()}
-          className="text-primary_color text-[16px] cursor-pointer"
+          className="text-[#F1AB16] text-[16px] cursor-pointer"
         />
-        <h2 className="text-[18px] font-bold text-primary_color">{title}</h2>
+        <h2 className="text-[18px] font-bold text-[#F1AB16]">{title}</h2>
       </div>
       {children && <div>{children}</div>}
     </div>

@@ -37,10 +37,10 @@ function DuaCard({ dua }: { dua: DuaItem }) {
     <div style={{ minWidth: '150px' }}>
       <Button
         type="text"
-        icon={<EditOutlined className="!text-[#029385] !text-[14px]" />}
-        className="!flex !items-center !gap-[10px] !w-full !text-left !rounded-lg hover:!bg-[#e6f7f5]"
+        icon={<EditOutlined className="!text-[#F1AB16] !text-[14px]" />}
+        className="!flex !items-center !gap-[10px] !w-full !text-left !rounded-lg hover:!bg-[#FDF3DC]"
         style={{
-          color: '#029385', fontSize: 13, fontWeight: 500, padding: '9px 12px', height: 'auto',
+          color: '#F1AB16', fontSize: 13, fontWeight: 500, padding: '9px 12px', height: 'auto',
         }}
         onClick={(e) => {
           e.preventDefault();

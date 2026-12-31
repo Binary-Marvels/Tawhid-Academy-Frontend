@@ -24,7 +24,7 @@ function SystemFeedback() {
   return (
     <>
       <div className="flex justify-between items-center border-[1px] border-t-[0px] border-x-[0px] border-solid border-[#E5E5EA] min-h-[72px] px-3 tablet:flex-col tablet:items-start tablet:gap-2 tablet:py-2">
-        <h1 className="text-[15px] font-bold leading-[25px] text-[#029385]">System Feedback</h1>
+        <h1 className="text-[15px] font-bold leading-[25px] text-[#F1AB16]">System Feedback</h1>
         <div className="flex gap-2 tablet:w-full tablet:flex-wrap">
           <RangePicker
             className="customSelect w-full max-w-[250px] p-[10px] h-[30px] bg-white rounded-[10px] border-solid border-[1px] border-[#8E8E93]"

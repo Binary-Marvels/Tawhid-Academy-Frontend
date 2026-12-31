@@ -81,7 +81,7 @@ function CopyVerseButton({ verse }: { verse?: QuranVerse }) {
         onClick={copyVerse}
       >
         {isCopied
-          ? <CheckOutlined className="text-[14px] text-[#008484]" />
+          ? <CheckOutlined className="text-[14px] text-[#F1AB16]" />
           : <CopyOutlined className="text-[14px] text-[#868686]" />}
       </Button>
     </Tooltip>

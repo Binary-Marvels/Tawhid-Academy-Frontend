@@ -24,7 +24,7 @@ const CustomRow = React.memo(({ children, className, ...props }: any) => {
     return (
       <tr {...props}>
         <td colSpan={11} style={{ textAlign: 'center' }}>
-          <span className="text-primary_color">Getting slots ...</span>
+          <span className="text-[#F1AB16]">Getting slots ...</span>
         </td>
       </tr>
     );
@@ -554,16 +554,16 @@ function SummaryTable(calheight: any) {
       okButtonProps: {
         type: 'primary',
         style: {
-          backgroundColor: '#0755ba',
-          color: '#ffffff',
+          backgroundColor: '#F1AB16',
+          color: '#FFFFFF',
         },
       },
 
       cancelButtonProps: {
         type: 'default',
         style: {
-          borderColor: '#0755ba',
-          color: '#0755ba',
+          borderColor: '#F1AB16',
+          color: '#F1AB16',
         },
       },
     });

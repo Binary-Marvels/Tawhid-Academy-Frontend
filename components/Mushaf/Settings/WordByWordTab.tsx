@@ -35,7 +35,7 @@ function OptionChips<T extends string>({
               aria-pressed={isSelected}
               className={`!h-[30px] !flex !items-center !gap-[6px] !px-[12px] !rounded-full !shadow-none !border-0 !text-[14px] !leading-[18px] ${
                 isSelected
-                  ? '!bg-[#008484] hover:!bg-[#008484] !text-white hover:!text-white !font-medium'
+                  ? '!bg-[#F1AB16] hover:!bg-[#F1AB16] !text-white hover:!text-white !font-medium'
                   : '!bg-[#F4F5F6] hover:!bg-[#EBEEF0] !text-[#1E293B] hover:!text-[#1E293B] !font-normal'
               }`}
             >

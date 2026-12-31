@@ -76,8 +76,8 @@ function MyApp({ Component, pageProps }: AppProps) {
           }}
         />
       </Head>
-      <ConfigProvider theme={{ token: { colorPrimary: '#0755ba' } }}>
-        <NextNProgress color="#0755ba" height={3} />
+      <ConfigProvider theme={{ token: { colorPrimary: '#F1AB16' } }}>
+        <NextNProgress color="#F1AB16" height={3} />
         <BreadcrumbTracker />
         <QueryClientProvider client={queryClient}>
           {authorized && <Component {...pageProps} />}

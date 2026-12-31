@@ -325,8 +325,8 @@ function EditKalma() {
               htmlType="submit"
               loading={isUpdating}
               style={{
-                background: '#029385',
-                color: '#FFF',
+                background: '#F1AB16',
+                color: '#FFFFFF',
                 border: 'none',
                 borderRadius: 8,
                 height: 44,

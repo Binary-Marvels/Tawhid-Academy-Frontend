@@ -353,7 +353,7 @@ function LmsList({
                   <Avatar
                     key={student.id}
                     style={{
-                      backgroundColor: '#029385',
+                      backgroundColor: '#F1AB16',
                       border: '1px solid white',
                     }}
                     className="w-[30px] h-[30px] flex items-center justify-center text-white font-medium uppercase"

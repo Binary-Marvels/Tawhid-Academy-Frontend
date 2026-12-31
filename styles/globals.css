@@ -11,7 +11,9 @@
 
 :root {
   --statTable: #e4e7f0;
-  --primary_color: #029385;
+  --primary_color: #f1ab16;
+  --primary_dark: #064b3e;
+  --primary_green: #067460;
 }
 
 * {
@@ -352,7 +354,7 @@ html.qc-fonts-active body > div:not([id]) .arabic {
 
 .statTable .ant-table-wrapper .ant-table-cell-fix-left,
 .statTable .ant-table-wrapper .ant-table-cell-fix-right {
-  background-color: #0755ba1a !important;
+  background-color: #f1ab161a !important;
   position: sticky !important;
 }
 
@@ -705,7 +707,7 @@ html.qc-fonts-active body > div:not([id]) .arabic {
 } */
 
 .fc-col-header-cell.fc-day-today {
-  color: #fff !important;
+  color: #ffffff !important;
   background-color: var(--primary_color) !important;
 }
 
@@ -880,11 +882,11 @@ html.qc-fonts-active body > div:not([id]) .arabic {
 
 /* active calendar color  */
 .fc .fc-daygrid-day.fc-day-today {
-  background-color: #0755ba1a;
+  background-color: #f1ab161a;
 }
 
 .fc .fc-timegrid-col.fc-day-today {
-  background-color: #0755ba1a;
+  background-color: #f1ab161a;
 }
 
 /* ******** */
@@ -1415,7 +1417,7 @@ html.qc-fonts-active body > div:not([id]) .arabic {
   background-color: var(--primary_color) !important;
   padding: 8px 15px;
   border-right: 1px solid white !important;
-  color: white !important;
+  color: #ffffff !important;
 }
 
 .report_Table
@@ -1665,7 +1667,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 }
 
 .ant-menu-submenu-title:hover {
-  background: #0755ba2d !important;
+  background: #f1ab162d !important;
   color: #6b7a99 !important;
   /* Use the correct text color variable */
 }
@@ -1675,7 +1677,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 }
 
 .sidebar .ant-menu-submenu-arrow {
-  color: #0755ba2d !important;
+  color: #f1ab162d !important;
 }
 
 .sidebar .ant-menu-item {
@@ -1875,7 +1877,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 .mission-btn {
   background-color: #5856d6 !important;
   color: #ffffff !important;
-  border: #029385 !important;
+  border: #f1ab16 !important;
   border-radius: 45px !important;
   padding: 5px 10px !important;
   font-weight: 500 !important;
@@ -1949,7 +1951,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 .quiz-attempt .ant-progress .ant-progress-bg {
   height: 20px !important;
   border-radius: 5px !important;
-  background-color: #029385;
+  background-color: #f1ab16;
 }
 
 .quiz-attempt-image .ant-image {
@@ -2926,7 +2928,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
   text-align: center !important;
   font-family: 'Prompt', sans-serif !important;
   font-size: 16px !important;
-  background-color: #02b890 !important;
+  background-color: #f1ab16 !important;
   color: #ffffff !important;
   border: none !important;
   border-radius: 5px !important;
@@ -2963,7 +2965,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 .tp-btn-primary.ant-btn {
   font-family: 'Amaranth', sans-serif !important;
   font-size: 20px !important;
-  background-color: #02b890 !important;
+  background-color: #f1ab16 !important;
   color: #ffffff !important;
   border: none !important;
   border-radius: 5px !important;
@@ -2973,7 +2975,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
 
 .tp-btn-primary.ant-btn:hover,
 .tp-btn-primary.ant-btn:focus {
-  background-color: #029385 !important;
+  background-color: #f1ab16 !important;
   color: #ffffff !important;
 }
 
@@ -3163,7 +3165,7 @@ input[type='date']::-webkit-calendar-picker-indicator {
   height: 22px;
   padding: 0 5px;
   border-radius: 999px;
-  background: #029385;
+  background: #f1ab16;
   color: #ffffff;
   font-size: 10.5px;
   font-weight: 700;
@@ -3429,18 +3431,18 @@ input[type='date']::-webkit-calendar-picker-indicator {
 .referrals-table .ant-pagination-item:hover,
 .referrals-table .ant-pagination-prev:hover .ant-pagination-item-link,
 .referrals-table .ant-pagination-next:hover .ant-pagination-item-link {
-  border-color: #029385;
+  border-color: #f1ab16;
 }
 .referrals-table .ant-pagination-item:hover a {
-  color: #029385;
+  color: var(--primary_color);
 }
 .referrals-table .ant-pagination-item-active {
-  background: #029385;
-  border-color: #029385;
+  background: #f1ab16;
+  border-color: #f1ab16;
 }
 .referrals-table .ant-pagination-item-active a,
 .referrals-table .ant-pagination-item-active:hover a {
-  color: #fff;
+  color: #ffffff;
 }
 .referrals-table .ant-pagination-prev .ant-pagination-item-link,
 .referrals-table .ant-pagination-next .ant-pagination-item-link {
@@ -3511,18 +3513,18 @@ input[type='date']::-webkit-calendar-picker-indicator {
 .referrer-students-pagination .ant-pagination-item:hover,
 .referrer-students-pagination .ant-pagination-prev:hover .ant-pagination-item-link,
 .referrer-students-pagination .ant-pagination-next:hover .ant-pagination-item-link {
-  border-color: #029385;
+  border-color: #f1ab16;
 }
 .referrer-students-pagination .ant-pagination-item:hover a {
-  color: #029385;
+  color: var(--primary_color);
 }
 .referrer-students-pagination .ant-pagination-item-active {
-  background: #029385;
-  border-color: #029385;
+  background: #f1ab16;
+  border-color: #f1ab16;
 }
 .referrer-students-pagination .ant-pagination-item-active a,
 .referrer-students-pagination .ant-pagination-item-active:hover a {
-  color: #fff;
+  color: #ffffff;
 }
 .referrer-students-pagination .ant-pagination-prev .anticon,
 .referrer-students-pagination .ant-pagination-next .anticon {

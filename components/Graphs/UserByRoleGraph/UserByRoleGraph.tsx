@@ -16,7 +16,7 @@ const roleColorMap: Record<string, string> = {
   TEACHER: '#FFCC00',
   STUDENT: '#FF6633',
   SCHEDULER: '#00C7BE',
-  ADMIN: '#029385',
+  ADMIN: '#067460',
 };
 
 function UserByRoleGraph() {
@@ -70,7 +70,7 @@ function UserByRoleGraph() {
           <span className="text-[13px] font-medium leading-[100%] text-text_black_70 tablet:text-[12px] mobile:text-[11px]">
             {item?.label}
           </span>
-          <span className="text-[12px] font-bold leading-[14px] text-primary_color tablet:text-[11px]">
+          <span className="text-[12px] font-bold leading-[14px] text-[#F1AB16] tablet:text-[11px]">
             {item.value}
           </span>
         </div>

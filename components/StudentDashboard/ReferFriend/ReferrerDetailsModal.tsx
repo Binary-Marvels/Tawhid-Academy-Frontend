@@ -178,7 +178,7 @@ function StudentField({
     <div className="flex items-center gap-[15px] flex-1 min-w-0">
       <span
         className="flex items-center justify-center w-[26px] h-[26px] rounded-full text-white text-[14px] leading-[16px] font-bold shrink-0"
-        style={{ background: '#029385' }}
+        style={{ background: '#F1AB16' }}
       >
         {index}
       </span>
@@ -325,9 +325,9 @@ function ReferrerDetailsModal({ open, referral, onClose }: ReferrerDetailsModalP
           type="button"
           onClick={onClose}
           className="flex items-center justify-center w-[32px] h-[32px] rounded-[8px] border-none cursor-pointer"
-          style={{ background: 'rgba(2, 147, 133, 0.15)' }}
+          style={{ background: 'rgba(241, 171, 22, 0.15)' }}
         >
-          <CloseOutlined style={{ color: '#029385', fontSize: 14 }} />
+          <CloseOutlined style={{ color: '#F1AB16', fontSize: 14 }} />
         </button>
       </div>
 

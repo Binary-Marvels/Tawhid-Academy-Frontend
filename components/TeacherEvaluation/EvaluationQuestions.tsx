@@ -162,7 +162,7 @@ function EvaluationQuestions() {
     <div className="w-full bg-white">
       <div className="flex justify-between items-center gap-3 flex-wrap border-[1px] border-t-[0px] border-x-[0px] border-solid border-[#E5E5EA] min-h-[72px] px-3 py-2">
         <div>
-          <h1 className="text-[15px] font-bold leading-[25px] text-[#029385]">
+          <h1 className="text-[15px] font-bold leading-[25px] text-[#F1AB16]">
             Evaluation Questions
           </h1>
           <div className="text-[12px] text-[#6E6E73]">
@@ -178,7 +178,7 @@ function EvaluationQuestions() {
           <Button onClick={() => router.push('/teacher-evaluations')}>Back to Evaluations</Button>
           <Button
             type="primary"
-            className="!bg-[#029385]"
+            className="!bg-[#F1AB16]"
             icon={<PlusOutlined />}
             onClick={() => openSectionModal()}
           >
@@ -281,7 +281,7 @@ function EvaluationQuestions() {
                               style={{ fontSize: 12, color: '#F5A623' }}
                               className="whitespace-normal [&_.ant-rate-star]:!me-[2px]"
                             />
-                            <span className="text-[13px] font-semibold text-[#029385]">
+                            <span className="text-[13px] font-semibold text-[#F1AB16]">
                               {question.maxScore}
                               {' '}
                               {question.maxScore === 1 ? 'star' : 'stars'}
@@ -326,7 +326,7 @@ function EvaluationQuestions() {
         open={!!sectionModal}
         title={sectionModal?.section ? 'Edit Section' : 'Add Section'}
         okText="Save"
-        okButtonProps={{ className: '!bg-[#029385]', loading: isSavingSection }}
+        okButtonProps={{ className: '!bg-[#F1AB16]', loading: isSavingSection }}
         onOk={() => sectionForm.submit()}
         onCancel={() => setSectionModal(null)}
         destroyOnClose
@@ -346,7 +346,7 @@ function EvaluationQuestions() {
         open={!!questionModal}
         title={questionModal?.question ? 'Edit Question' : 'Add Question'}
         okText="Save"
-        okButtonProps={{ className: '!bg-[#029385]', loading: isSavingQuestion }}
+        okButtonProps={{ className: '!bg-[#F1AB16]', loading: isSavingQuestion }}
         onOk={() => questionForm.submit()}
         onCancel={() => setQuestionModal(null)}
         destroyOnClose

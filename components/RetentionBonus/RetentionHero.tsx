@@ -89,7 +89,7 @@ function StatCard({
   return (
     <div className="bg-white rounded-[12px] border border-[#E3EAE8] px-[24px] py-[24px] border-solid">
       <p className="text-[14px] text-[#4A5A57] mb-[14px]">{label}</p>
-      <p className={`text-[28px] font-bold leading-none mb-[16px] ${accent ? 'text-[#0E8C7B]' : 'text-[#0F2A27]'}`}>{value}</p>
+      <p className={`text-[28px] font-bold leading-none mb-[16px] ${accent ? 'text-[#F1AB16]' : 'text-[#0F2A27]'}`}>{value}</p>
       <p className="text-[13px] text-[#5D6E6A]">{note}</p>
     </div>
   );
@@ -124,7 +124,7 @@ function RetentionHero({ overview }: { overview: RetentionOverview }) {
         <button
           type="button"
           onClick={() => setRulesOpen(true)}
-          className="h-[44px] px-[18px] rounded-[8px] border border-[#D9E2E0] bg-white text-[14px] text-[#0F2A27] cursor-pointer hover:border-[#0E8C7B] border-solid"
+          className="h-[44px] px-[18px] rounded-[8px] border border-[#D9E2E0] bg-white text-[14px] text-[#0F2A27] cursor-pointer hover:border-[#F1AB16] border-solid"
         >
           Bonus rules
         </button>

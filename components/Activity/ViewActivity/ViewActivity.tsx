@@ -161,7 +161,7 @@ function ViewActivity() {
             <button
               type="button"
               onClick={() => setShowFullDescription(!showFullDescription)}
-              className="mt-2 text-primary_color font-medium bg-transparent border-none cursor-pointer p-0"
+              className="mt-2 text-[#F1AB16] font-medium bg-transparent border-none cursor-pointer p-0"
             >
               {showFullDescription ? 'Read Less' : 'Read More'}
             </button>

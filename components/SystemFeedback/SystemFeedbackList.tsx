@@ -79,8 +79,8 @@ function SystemFeedbackList({
               const userRating = RATINGS.find((r) => r.value === user?.type);
 
               // Alternating row backgrounds
-              const rowBg = index % 2 === 0 ? 'bg-[#E6F7F5]' : 'bg-[#F3F3F8]';
-              const avatarBg = '#029385'; // main app color
+              const rowBg = index % 2 === 0 ? 'bg-[#FDF3DC]' : 'bg-[#F3F3F8]';
+              const avatarBg = '#F1AB16'; // main app color
 
               // Dynamic rating badge colors
               let badgeBg = 'bg-gray-200';
@@ -90,7 +90,7 @@ function SystemFeedbackList({
                 badgeText = 'text-[#C62828]';
               } else if (userRating?.value === 'GOOD') {
                 badgeBg = 'bg-[#B2DFDB]';
-                badgeText = 'text-[#00796B]';
+                badgeText = 'text-[#F1AB16]';
               } else if (userRating?.value === 'LOVE_IT') {
                 badgeBg = 'bg-[#E1BEE7]';
                 badgeText = 'text-[#6A1B9A]';

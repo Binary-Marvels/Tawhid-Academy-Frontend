@@ -205,7 +205,7 @@ const { TextArea } = Input;
         <div className="flex justify-end w-full">
           <Button
             htmlType="submit"
-            className="flex justify-center items-center text-[18px] font-[500] !text-white hover:!text-[#0755ba] bg-primary_color hover:!bg-primary_color py-[20px] rounded-[21px] px-[20px]"
+            className="flex justify-center items-center text-[18px] font-[500] !text-white hover:!text-white bg-primary_color hover:!bg-primary_color py-[20px] rounded-[21px] px-[20px]"
           >
             Save
           </Button>

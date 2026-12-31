@@ -35,7 +35,7 @@ function Breadcrumbs() {
                   <Link href={item?.href}>
                     <span
                       className={`inline-block max-w-[150px] truncate ${
-                        item?.href === currentPath ? 'text-primary_color' : ''
+                        item?.href === currentPath ? 'text-[#F1AB16]' : ''
                       }`}
                     >
                       {formatBreadcrumbLabel(item?.label)}

@@ -6,7 +6,7 @@ import { MushafSection, MushafSidebarTab, MushafSurah } from '../../../interface
 import { searchKey } from '../../../utils/searchText';
 
 const ROW_BUTTON = '!w-full !shrink-0 !flex !items-center !rounded-[8px] !shadow-none !text-left';
-const ACTIVE_CELL = '!bg-[#E6F4F4] hover:!bg-[#E6F4F4] !border-0 !border-l-4 !border-solid !border-l-[#008484]';
+const ACTIVE_CELL = '!bg-[#FDF3DC] hover:!bg-[#FDF3DC] !border-0 !border-l-4 !border-solid !border-l-[#F1AB16]';
 const INACTIVE_CELL = '!bg-transparent hover:!bg-[#F8FAFC] !border-0';
 
 // the chapters passed in also carry their verse count and english name
@@ -75,7 +75,7 @@ NoMatches.defaultProps = {
 
 function CompletedBadge() {
   return (
-    <span className="w-[16px] h-[16px] shrink-0 flex items-center justify-center rounded-full bg-[#008484]">
+    <span className="w-[16px] h-[16px] shrink-0 flex items-center justify-center rounded-full bg-[#F1AB16]">
       <CheckOutlined className="text-[9px] text-white" />
     </span>
   );
@@ -110,7 +110,7 @@ function SectionList({
           >
             <span
               className={`pl-[12px] text-[14px] leading-[12px] ${
-                isActive ? 'text-[#029385] font-semibold' : 'text-black font-normal'
+                isActive ? 'text-[#F1AB16] font-semibold' : 'text-black font-normal'
               }`}
             >
               {`${label} ${section.number}`}
@@ -241,7 +241,7 @@ function MushafSidebar({
         <Button
           type="text"
           onClick={onSearchEnter}
-          className={`${ROW_BUTTON} !h-[30px] !pl-[16px] !pr-[12px] ${INACTIVE_CELL} !text-[14px] !text-[#029385] !font-semibold`}
+          className={`${ROW_BUTTON} !h-[30px] !pl-[16px] !pr-[12px] ${INACTIVE_CELL} !text-[14px] !text-[#F1AB16] !font-semibold`}
         >
           {`Go to verse ${verseTarget.surah.number}:${verseTarget.verse}`}
         </Button>
@@ -251,7 +251,7 @@ function MushafSidebar({
       )}
       {filteredSurahs.map((surah) => {
         const isActive = surah.id === selectedSurahId;
-        const textColor = isActive ? 'text-[#029385] font-semibold' : 'text-black font-normal';
+        const textColor = isActive ? 'text-[#F1AB16] font-semibold' : 'text-black font-normal';
         return (
           <Button
             key={surah.id}
@@ -286,7 +286,7 @@ function MushafSidebar({
         {!filteredSurahs.length && <NoMatches title="No surah found" />}
         {filteredSurahs.map((surah) => {
           const isActive = surah.id === selectedSurahId;
-          const textColor = isActive ? 'text-[#029385] font-semibold' : 'text-black font-normal';
+          const textColor = isActive ? 'text-[#F1AB16] font-semibold' : 'text-black font-normal';
           return (
             <Button
               key={surah.id}
@@ -358,7 +358,7 @@ function MushafSidebar({
               onClick={() => onChangeTab(tab)}
               className={`flex-1 !h-[25px] !p-0 !gap-0 !rounded-[6px] !border-0 !shadow-none !text-[14px] !leading-[12px] ${
                 isActive
-                  ? '!bg-[#008484] hover:!bg-[#008484] !text-white hover:!text-white !font-semibold'
+                  ? '!bg-[#F1AB16] hover:!bg-[#F1AB16] !text-white hover:!text-white !font-semibold'
                   : '!bg-transparent hover:!bg-transparent !text-black hover:!text-black !font-normal'
               }`}
             >

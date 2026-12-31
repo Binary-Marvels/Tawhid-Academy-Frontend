@@ -343,7 +343,7 @@ function ActivityTab() {
       <div
         className="w-full mt-auto flex items-center gap-4 rounded-[10px] px-5 py-[27px]"
         style={{
-          background: 'rgba(21, 137, 114, 0.05)',
+          background: 'rgba(241, 171, 22, 0.05)',
           border: '1px solid rgba(134, 134, 134, 0.2)',
         }}
       >
@@ -352,13 +352,13 @@ function ActivityTab() {
           style={{
             width: 80,
             height: 80,
-            background: 'rgba(21, 137, 114, 0.1)',
+            background: 'rgba(241, 171, 22, 0.1)',
           }}
         >
           <CheckCircleOutlined
             style={{
               fontSize: 38,
-              color: '#158972',
+              color: '#F1AB16',
             }}
           />
         </div>
@@ -367,7 +367,7 @@ function ActivityTab() {
           <h3
             className="m-0 font-bold text-[20px] leading-[16px]"
             style={{
-              color: '#029385',
+              color: '#F1AB16',
               fontFamily: 'Roboto, sans-serif',
             }}
           >
@@ -377,7 +377,7 @@ function ActivityTab() {
           <p
             className="m-0 font-normal text-[18px] leading-[16px]"
             style={{
-              color: '#029385',
+              color: '#F1AB16',
               fontFamily: 'Roboto, sans-serif',
             }}
           >

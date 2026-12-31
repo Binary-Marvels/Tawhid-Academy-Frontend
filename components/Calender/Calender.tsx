@@ -112,16 +112,16 @@ function Calender() {
       okButtonProps: {
         type: 'primary',
         style: {
-          backgroundColor: '#0755ba',
-          color: '#ffffff',
+          backgroundColor: '#F1AB16',
+          color: '#FFFFFF',
         },
       },
 
       cancelButtonProps: {
         type: 'default',
         style: {
-          borderColor: '#0755ba',
-          color: '#0755ba',
+          borderColor: '#F1AB16',
+          color: '#F1AB16',
         },
       },
     });

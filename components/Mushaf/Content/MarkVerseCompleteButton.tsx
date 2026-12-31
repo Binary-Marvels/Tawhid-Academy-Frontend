@@ -32,7 +32,7 @@ function MarkVerseCompleteButton({ verseKey }: { verseKey: string }) {
       )}
       okText="Mark completed"
       cancelText="Cancel"
-      okButtonProps={{ className: '!bg-[#008484]' }}
+      okButtonProps={{ className: '!bg-[#F1AB16]' }}
       onConfirm={markComplete}
     >
       <Button
@@ -40,7 +40,7 @@ function MarkVerseCompleteButton({ verseKey }: { verseKey: string }) {
         loading={isSaving}
         aria-label={`Mark verse ${verseKey} as completed`}
         icon={<CheckCircleOutlined className="text-[13px]" />}
-        className="!h-[24px] !px-[8px] !flex !items-center !gap-[4px] !rounded-full !border !border-solid !border-[#008484] !bg-white hover:!bg-[#E6F4F4] !text-[12px] !leading-[14px] !font-medium !text-[#008484] !shadow-none"
+        className="!h-[24px] !px-[8px] !flex !items-center !gap-[4px] !rounded-full !border !border-solid !border-[#F1AB16] !bg-white hover:!bg-[#FDF3DC] !text-[12px] !leading-[14px] !font-medium !text-[#F1AB16] !shadow-none"
       >
         Mark as completed
       </Button>

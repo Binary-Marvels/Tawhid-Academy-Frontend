@@ -72,7 +72,7 @@ function StudentQuizHeader() {
       value: data?.totalQuizzes ?? 0,
       description: 'All time quizzes attempted',
       imageUrl: '/assets/icons/totalQuizzes.svg',
-      iconBg: '#1589721A',
+      iconBg: '#F1AB161A',
     },
     {
       id: 2,

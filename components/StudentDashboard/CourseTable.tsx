@@ -158,7 +158,7 @@ function LessonStatusIcon({
           width: 22,
           height: 22,
           borderRadius: '50%',
-          background: '#029385',
+          background: '#F1AB16',
         }}
       >
         <CheckOutlined style={{ fontSize: 11, color: '#FFFFFF' }} />
@@ -467,7 +467,7 @@ const createTabStyle = (color: string) => ({
 });
 
 const TAB_ACTIVE_STYLES = {
-  all: createTabStyle('#029385'),
+  all: createTabStyle('#F1AB16'),
   inProgress: createTabStyle('#0755ba'),
   completed: createTabStyle('#34c759'),
 };

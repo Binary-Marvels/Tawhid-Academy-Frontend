@@ -110,7 +110,7 @@ function StudentsFeedbackList() {
                 <div
                   key={rating?.id}
                   id={`rating-${rating?.id}`}
-                  className={rating?.id === linkedRatingId ? 'rounded-[10px] ring-2 ring-[#029385]' : ''}
+                  className={rating?.id === linkedRatingId ? 'rounded-[10px] ring-2 ring-[#F1AB16]' : ''}
                 >
                   <RatingCard
                     rating={rating}

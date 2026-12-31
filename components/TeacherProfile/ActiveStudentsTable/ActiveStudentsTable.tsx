@@ -59,7 +59,7 @@ function ActiveStudentsTable({
       key: 'status',
       align: 'center',
       render: (text) => {
-        const color = text === 'Active' ? '#029385' : '#FF6633';
+        const color = text === 'Active' ? '#067460' : '#FF6633';
         return (
           <span
             style={{ background: `${color}` }}

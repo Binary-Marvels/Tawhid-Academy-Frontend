@@ -11,11 +11,11 @@ function RateExperienceCard() {
   return (
     <>
       <div
-        className="flex flex-col justify-between h-full bg-[#039B7505] rounded-xl p-5"
+        className="flex flex-col justify-between h-full bg-[#F1AB1605] rounded-xl p-5"
         style={{ border: '1px solid #86868633' }}
       >
         <div className="flex gap-3">
-          <div className="aspect-square w-[75px] h-[75px] rounded-full bg-[#039B751A] flex items-center justify-center">
+          <div className="aspect-square w-[75px] h-[75px] rounded-full bg-[#F1AB161A] flex items-center justify-center">
             <Image src="/assets/icons/feedbackIcon.svg" preview={false} />
           </div>
           <div>
@@ -27,7 +27,7 @@ function RateExperienceCard() {
             <Button
               onClick={() => setIsModalOpen(true)}
               disabled={loginUserRole !== 'STUDENT'}
-              className="!bg-[#039B75] !border-none !text-white !font-medium text-[15px] leading-[100%] !rounded-[8px] !mt-4 px-[23px] py-[6px] !w-fit hover:!bg-[#039B75]"
+              className="!bg-[#F1AB16] !border-none !text-white !font-medium text-[15px] leading-[100%] !rounded-[8px] !mt-4 px-[23px] py-[6px] !w-fit hover:!bg-[#F1AB16]"
             >
               Give Feedback
             </Button>

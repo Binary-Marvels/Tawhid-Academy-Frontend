@@ -34,7 +34,7 @@ const sanitizeHtml = (html: string) => DOMPurify.sanitize(html, {
 });
 
 const SOURCE_BUTTON = '!h-[32px] !px-[10px] !py-[8px] !gap-0 !rounded-[5px] !shadow-none !border-[1px] !border-solid !border-[rgba(142,142,147,0.2)] hover:!border-[rgba(142,142,147,0.2)] !text-[16px] !leading-[16px] !font-normal';
-const SOURCE_ACTIVE = '!bg-[#029385] hover:!bg-[#029385] !text-white hover:!text-white';
+const SOURCE_ACTIVE = '!bg-[#F1AB16] hover:!bg-[#F1AB16] !text-white hover:!text-white';
 const SOURCE_IDLE = '!bg-[rgba(217,217,217,0.15)] hover:!bg-[rgba(217,217,217,0.15)] !text-[#5D5D65] hover:!text-[#5D5D65]';
 
 // tafsir html: headings, paragraphs, and quoted arabic in the quran font
@@ -195,7 +195,7 @@ function TafsirContent({
             </span>
           ),
         }]}
-        className={`w-full ${alignTabWithBadge ? '[&_.ant-tabs-nav-list]:!ml-[49px]' : '[&_.ant-tabs-nav-list]:!ml-[12px]'} [&_.ant-tabs-nav]:!mb-0 [&_.ant-tabs-nav:before]:!border-b-[rgba(149,149,149,0.3)] [&_.ant-tabs-tab]:!px-[5px] [&_.ant-tabs-tab]:!py-[4px] [&_.ant-tabs-tab-btn]:!text-[14px] [&_.ant-tabs-tab-btn]:!leading-[16px] [&_.ant-tabs-tab-btn]:!font-normal [&_.ant-tabs-tab-active_.ant-tabs-tab-btn]:!text-[#008484] [&_.ant-tabs-ink-bar]:!bg-[#008484] [&_.ant-tabs-ink-bar]:!h-[2px]`}
+        className={`w-full ${alignTabWithBadge ? '[&_.ant-tabs-nav-list]:!ml-[49px]' : '[&_.ant-tabs-nav-list]:!ml-[12px]'} [&_.ant-tabs-nav]:!mb-0 [&_.ant-tabs-nav:before]:!border-b-[rgba(149,149,149,0.3)] [&_.ant-tabs-tab]:!px-[5px] [&_.ant-tabs-tab]:!py-[4px] [&_.ant-tabs-tab-btn]:!text-[14px] [&_.ant-tabs-tab-btn]:!leading-[16px] [&_.ant-tabs-tab-btn]:!font-normal [&_.ant-tabs-tab-active_.ant-tabs-tab-btn]:!text-[#F1AB16] [&_.ant-tabs-ink-bar]:!bg-[#F1AB16] [&_.ant-tabs-ink-bar]:!h-[2px]`}
       />
 
       {/* Controls: font size, language, source */}

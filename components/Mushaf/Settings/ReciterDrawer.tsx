@@ -82,7 +82,7 @@ function ReciterDrawer({
               <Radio
                 key={option.id}
                 value={option.id}
-                className="!m-0 !flex !w-full !items-center !py-[9px] [&_.ant-radio+span]:!flex-1 [&_.ant-radio+span]:!min-w-0 [&_.ant-radio+span]:!pl-[10px] [&_.ant-radio+span]:!pr-0 [&_.ant-radio-checked_.ant-radio-inner]:!border-[#008484] [&_.ant-radio-checked_.ant-radio-inner]:!bg-[#008484]"
+                className="!m-0 !flex !w-full !items-center !py-[9px] [&_.ant-radio+span]:!flex-1 [&_.ant-radio+span]:!min-w-0 [&_.ant-radio+span]:!pl-[10px] [&_.ant-radio+span]:!pr-0 [&_.ant-radio-checked_.ant-radio-inner]:!border-[#F1AB16] [&_.ant-radio-checked_.ant-radio-inner]:!bg-[#F1AB16]"
               >
                 <span className="flex w-full min-w-0 items-center justify-between gap-[10px]">
                   <span className="min-w-0 flex-1 truncate text-[15px] leading-[20px] text-[#1E293B]">

@@ -16,7 +16,7 @@ const ReactApexChart = dynamic(() => import('react-apexcharts'), {
 });
 
 const SECTION_STYLES = [
-  { color: '#029385', rgb: '2, 147, 133', icon: '/assets/icons/mosque.svg' },
+  { color: '#067460', rgb: '6, 116, 96', icon: '/assets/icons/mosque.svg' },
   { color: '#F79029', rgb: '247, 144, 41', icon: '/assets/icons/tech-method.svg' },
   { color: '#FF6633', rgb: '255, 102, 51', icon: '/assets/icons/quran-memo.svg' },
   { color: '#6C5DD3', rgb: '108, 93, 211', icon: '/assets/icons/session-management.svg' },

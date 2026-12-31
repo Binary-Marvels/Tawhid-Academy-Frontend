@@ -36,9 +36,9 @@ export default function DynamicTagInput({
                    min-h-[32px]
                    border-[1px] border-solid border-[#D9D9D9] rounded-[30px]
                    pl-[15px] pr-2 py-1 cursor-text bg-white
-                   hover:border-[#40c0b0]
-                   focus-within:border-[#40c0b0]
-                   focus-within:shadow-[0_0_0_2px_rgba(64,192,176,0.15)]
+                   hover:border-[#F1AB16]
+                   focus-within:border-[#F1AB16]
+                   focus-within:shadow-[0_0_0_2px_rgba(241, 171, 22,0.15)]
                    transition-all duration-150"
         onClick={() => inputRef.current?.focus()}
         onKeyDown={() => inputRef.current?.focus()}
@@ -79,7 +79,7 @@ export default function DynamicTagInput({
         className="flex-shrink-0 h-[32px] px-3
                    border-[1px] border-solid border-[#D9D9D9] rounded-[6px]
                    bg-white text-[13px] font-[500] text-gray-700
-                   hover:!border-[#40c0b0] hover:!text-[#40c0b0]
+                   hover:!border-[#F1AB16] hover:!text-[#F1AB16]
                    transition-all duration-150 whitespace-nowrap"
       >
         + Add

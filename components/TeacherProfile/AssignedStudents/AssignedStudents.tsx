@@ -73,7 +73,7 @@ function AssignedStudents({ selectedTeacher }: { selectedTeacher: number | null 
           return (
             <div
               key={enroll?.id}
-              className="w-10 h-10 mobile:w-6 mobile:h-6 tablet:w-8 tablet:h-8 rounded-full overflow-hidden flex items-center justify-center bg-[#029385] outline-none focus:outline-none"
+              className="w-10 h-10 mobile:w-6 mobile:h-6 tablet:w-8 tablet:h-8 rounded-full overflow-hidden flex items-center justify-center bg-[#F1AB16] outline-none focus:outline-none"
             >
               {fileUrl ? (
                 <Image

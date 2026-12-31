@@ -362,16 +362,16 @@ function EditEventForm({
       okButtonProps: {
         type: 'primary',
         style: {
-          backgroundColor: '#0755ba',
-          color: '#ffffff',
+          backgroundColor: '#F1AB16',
+          color: '#FFFFFF',
         },
       },
 
       cancelButtonProps: {
         type: 'default',
         style: {
-          borderColor: '#0755ba',
-          color: '#0755ba',
+          borderColor: '#F1AB16',
+          color: '#F1AB16',
         },
       },
     });
@@ -403,7 +403,7 @@ function EditEventForm({
 
           {getMe?.role === 'STUDENT' || getMe?.role === 'TEACHER' ? null : (
             <Button
-              className="flex justify-center items-center hover:!bg-primary_color hover:!text-[#fff] bg-transparent h-[30px] cursor-pointer"
+              className="flex justify-center items-center hover:!bg-primary_color hover:!text-white bg-transparent h-[30px] cursor-pointer"
               onClick={showSlotHistoryModal}
             >
               <HistoryOutlined rev={undefined} className="text-lg" />
