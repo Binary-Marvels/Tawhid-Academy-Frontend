@@ -77,10 +77,10 @@ export default function RateExperienceModal({ open, onClose }: RateExperienceMod
       {/* Header */}
       <div className="flex flex-col items-center gap-2 w-full mb-6">
         <span className="font-medium text-[18px] text-black text-center">
-          How is Your myTutorHub Experience
+          How is Your Tawhid Academy Experience
         </span>
         <span className="text-[12px] text-black opacity-70 text-center">
-          Share your feedback about myTutorHub platform
+          Share your feedback about Tawhid Academy platform
         </span>
       </div>
 

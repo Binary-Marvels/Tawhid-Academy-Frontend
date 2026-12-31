@@ -39,7 +39,7 @@ function ReferFriendCard({ userId, referrerName }: ReferFriendCardProps) {
         <div>
           <h3 className="text-[20px] leading-[20px] font-medium text-black mb-1">Refer a Friend</h3>
           <p className="text-[14px] leading-[22px] font-normal text-[#202224]">
-            Refer your friend and earn an exciting rewards when they join My TutorHub.
+            Refer your friend and earn an exciting rewards when they join Tawhid Academy.
           </p>
           <Button
             onClick={handleReferClick}

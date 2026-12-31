@@ -402,7 +402,7 @@ function AddEventForm({
   const repeatHandleOnChange = (value: string) => {
     setRepetitionValue(value);
   };
-  const data = localStorage.getItem('oqt') as any;
+  const data = localStorage.getItem('toheeda-academy') as any;
   const parsedDataUser = JSON.parse(data);
   useEffect(() => {
     if (!slotTypeValue) {

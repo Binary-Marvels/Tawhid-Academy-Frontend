@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 import { Image } from 'antd';
 import React from 'react';
+import { INVOICES_EMAIL, SUPPORT_EMAIL } from '../../utils/brand';
 
 function Index() {
   return (
@@ -29,7 +30,7 @@ function Index() {
         <div className="pb-[20px] px-[35px] text-[16px] font-normal leading-[1.5rem]">
           <div className="pb-4">
             <p className="terms_policy">
-              Welcome to My Tutor Hub!
+              Welcome to Tawhid Academy!
               {' '}
               <br />
               Important policies and procedures related to class cancellation,
@@ -56,10 +57,13 @@ function Index() {
               </li>
               <li className="pb-[15px] terms_policy">
                 If you are unable to make payments due to financial hardship,
-                please contact us at invoices@mytutorhub.co.
+                please contact us at
+                {' '}
+                {INVOICES_EMAIL}
+                .
               </li>
               <li className="pb-[15px] terms_policy">
-                My Tutor Hub maintains a fund for sponsoring students who are
+                Tawhid Academy maintains a fund for sponsoring students who are
                 going through financial hardship, and depending on your
                 circumstances, funds can be allocated towards your fees.
               </li>
@@ -157,7 +161,7 @@ function Index() {
                   preview={false}
                   src="/assets/images/footerLogo.png"
                   alt="Footer Image"
-                  style={{ width: '200px' }}
+                  style={{ width: '150px' }}
                 />
               </div>
               <div>
@@ -236,7 +240,7 @@ function Index() {
                     />
                   </span>
                   <a
-                    href="mailto:support@mytutorhub.co"
+                    href={`mailto:${SUPPORT_EMAIL}`}
                     style={{ textDecoration: 'none' }}
                   >
                     <p
@@ -246,7 +250,7 @@ function Index() {
                         fontSize: 'clamp(12px, 2vw, 14px)',
                       }}
                     >
-                      support@mytutorhub.co
+                      {SUPPORT_EMAIL}
                     </p>
                   </a>
                 </div>

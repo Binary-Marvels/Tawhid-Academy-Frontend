@@ -161,8 +161,8 @@ function CreateWarningModal({
                   value: 'Background Noise from teacher end',
                 },
                 {
-                  label: 'Not using OQT curriculum',
-                  value: 'Not using OQT curriculum',
+                  label: 'Not using Tawhid Academy curriculum',
+                  value: 'Not using Tawhid Academy curriculum',
                 },
                 {
                   label: "Teacher didn't not take students assessment",

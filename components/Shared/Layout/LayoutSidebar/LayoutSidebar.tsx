@@ -386,9 +386,9 @@ function LayoutSidebar({
                   />
                 </div>
               ) : data ? (
-                <div className="rounded-full w-[40px] h-[40px] bg-white !text-white marker:h-[50px] text-[24px] font-semibold flex justify-center items-center cursor-pointer px-[10px]">
+                <div className="rounded-full w-[40px] h-[40px] bg-white !text-white marker:h-[50px] text-[24px] font-semibold flex justify-center items-center cursor-pointer px-[4px]">
                   <Image
-                    src="/assets/images/headerLogo.svg"
+                    src="/assets/images/logoIcon.png"
                     preview={false}
                     className="object-contain"
                     alt="logo"

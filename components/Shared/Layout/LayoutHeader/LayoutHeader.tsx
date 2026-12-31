@@ -128,11 +128,11 @@ function LayoutHeader({ toggleSidebar }: LayoutHeaderProps) {
                     />
                   )}
                 </div>
-                <div className="flex justify-center items-center ml-4 tablet:ml-0 !h-[39px] !w-[165px]">
+                <div className="flex justify-center items-center ml-4 tablet:ml-0 !h-[48px] !w-[96px]">
                   <Image
                     src="/assets/images/headerLogo.svg"
                     preview={false}
-                    className="object-contain !h-[39px] !w-[165px]"
+                    className="object-contain !h-[48px] !w-[96px]"
                     alt="logo"
                   />
                 </div>

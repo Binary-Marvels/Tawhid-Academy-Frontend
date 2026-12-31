@@ -1,17 +1,12 @@
 /* eslint-disable jsx-a11y/alt-text */
 import { Image } from "antd";
 import React from "react";
+import { SOCIAL_LINKS } from "../../../utils/brand";
 
 function SocialIcons() {
-    const socialLinks = {
-      mobilefacebook: "https://www.facebook.com/mytutorhub.co",
-      mobileInstagram: "https://www.facebook.com/mytutorhub.co",
-      mobileTikTok: "https://www.tiktok.com/@mytutorhub",
-    };
-
     return (
       <div className="flex items-center gap-[28px] justify-center">
-        {Object?.entries(socialLinks)?.map(([icon, link]) => (
+        {Object?.entries(SOCIAL_LINKS)?.map(([icon, link]) => (
           <a
             key={icon} // Added key prop for better React performance
             href={link}

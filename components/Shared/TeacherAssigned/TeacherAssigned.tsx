@@ -75,7 +75,7 @@ function TeacherAssigned({ courseId = undefined, subjectId = undefined }: Teache
               {user?.Teacher?.lastName}
             </div>
             <div className="text-[12px] text-black font-[400] leading-[15px]">
-              Quran Teacher at MyTutorHub
+              Quran Teacher at Tawhid Academy
             </div>
             <div className="flex flex-row flex-wrap gap-[6px]">
               <div className="flex justify-center items-center flex-row gap-1">
