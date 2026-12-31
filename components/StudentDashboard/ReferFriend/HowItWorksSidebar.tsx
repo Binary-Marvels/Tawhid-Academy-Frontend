@@ -59,7 +59,7 @@ function HowItWorksSidebar() {
           style={{ borderTop: '1px solid rgba(134, 134, 134, 0.2)' }}
         >
           <StarOutlined style={{ color: '#FBB540', fontSize: 18 }} className="shrink-0" />
-          <span>Thanks you for helping others learn and grow with MyTutorHub!</span>
+          <span>Thanks you for helping others learn and grow with Tawhid Academy!</span>
         </div>
       </div>
       {/* Referral Rewards */}

@@ -23,7 +23,7 @@ export default function Certificate({ name, date }: CertificateProps) {
         <div className="absolute top-[14px] left-1/2 -translate-x-1/2 skew-y-[-5deg] w-[210px] h-[40px] bg-[#fde4c8] flex justify-center items-center">
           <div className="flex flex-col items-center skew-y-[5deg]">
             <div className="font-quicksand font-bold text-[11px] text-[#f7941e]">
-              MYTUTORHUB
+              TAWHID ACADEMY
             </div>
             <div className="font-fredoka text-[18px] text-teal-800 -mt-1">
               Certificate

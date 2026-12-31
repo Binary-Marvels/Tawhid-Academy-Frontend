@@ -4,7 +4,7 @@ import { getLoginUser } from './loginUser';
 export const smallLayoutRoutes = ({ selectedTimezone }: { selectedTimezone: string }) => {
   const { loginUserRole } = getLoginUser();
 
-  const oqtRoutes = [
+  const appRoutes = [
     {
       id: 1,
       name: 'Main',
@@ -250,13 +250,13 @@ export const smallLayoutRoutes = ({ selectedTimezone }: { selectedTimezone: stri
     },
   ];
 
-  return oqtRoutes;
+  return appRoutes;
 };
 
 export const layoutRoutes = ({ selectedTimezone }: { selectedTimezone: string }) => {
   const { loginUserRole } = getLoginUser();
 
-  const oqtRoutes = [
+  const appRoutes = [
     {
       id: 1,
       name: 'Main',
@@ -863,7 +863,7 @@ export const layoutRoutes = ({ selectedTimezone }: { selectedTimezone: string })
     },
   ];
 
-  return oqtRoutes;
+  return appRoutes;
 };
 
 export const lessonLayoutRoutes = () => {

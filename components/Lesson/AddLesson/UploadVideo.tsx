@@ -81,7 +81,7 @@ export default function UploadVideo({
 
   useEffect(() => {
     if (initialValues?.lessonVideo?.url && !video && !thumbnail) {
-      const fullUrl = `https://oqt.binarymarvels.com/${initialValues.lessonVideo.url}`;
+      const fullUrl = `${process.env.NEXT_PUBLIC_BACKEND_URL}/${initialValues.lessonVideo.url}`;
       setThumbnail(fullUrl);
       setIsInitialVideo(true); // mark this as coming from initial values
     }

@@ -136,7 +136,7 @@ function LmsFooter() {
               className={`${MiddleColClass()}flex flex-col items-center justify-center  ml-[-100px] tabletlg:ml-[-50px]`}
             >
               <div className="tabletlg:ml-[-50px] ml-[-50px] maxTabletlg:ml-[-10px] flex flex-col items-center justify-center z-10">
-                <div className="w-[169px] h-[40px] maxTabletlg:w-[120px]">
+                <div className="w-[140px] maxTabletlg:w-[120px]">
                 <Image
                   src="/assets/images/logo.png"
                   alt="Logo"
@@ -217,7 +217,7 @@ function LmsFooter() {
                 <Image
                   src="/assets/images/logo.png"
                   preview={false}
-                  className="w-[213px] h-[50px]"
+                  className="!w-[150px] h-auto"
                 />
                 <div className="bg-gradient-to-r from-[#FA9303] to-[#fa93034b] w-[236px] h-[3px]" />
                 <SocialIcons />

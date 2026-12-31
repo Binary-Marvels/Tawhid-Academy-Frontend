@@ -59,7 +59,7 @@ function StudentJourney({ overview }: { overview: RetentionOverview }) {
         <div>
           <p className="text-[12px] font-semibold tracking-[0.18em] text-[#4F6662] mb-[10px]">TEACHER&apos;S STUDENT JOURNEY</p>
           <h2 className="text-[20px] font-bold text-[#0F2A27] mb-[8px]">Assignments &amp; monthly drops</h2>
-          <p className="text-[14px] text-[#5D6E6A]">A complete view from your first day at MTH.</p>
+          <p className="text-[14px] text-[#5D6E6A]">A complete view from your first day at Tawhid Academy.</p>
         </div>
         <span className="rounded-[6px] bg-[#E3EEEA] px-[12px] py-[8px] text-[13px] text-[#3E5A55]">
           {`Since ${fmtDate(since)}`}

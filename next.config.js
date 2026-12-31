@@ -19,6 +19,14 @@ const withTM = require("next-transpile-modules")([
   "rc-motion",
 ]);
 
+// Backends that serve uploaded images
+const backendHosts = [
+  process.env.NEXT_PUBLIC_BACKEND_URL,
+  process.env.NEXT_PUBLIC_STUDENT_BACKEND_URL,
+]
+  .filter(Boolean)
+  .map((url) => new URL(url).hostname);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = withTM({
   reactStrictMode: false,
@@ -26,18 +34,11 @@ const nextConfig = withTM({
   images: {
     domains: [
       "localhost",
-      "oqt.binarymarvels.com",
-      "vercel.app",
-      "api.onlinequrantutor.co.uk",
-      "api.oqt-prod-testing.binarymarvels.com",
-      "api-oht-staging.binarymarvels.com",
-      "api.oqt-prod-testing.binarymarvels.com",
-      "api.oqt-staging.binarymarvels.com",
+      ...backendHosts,
+      "vercel.app",
+      "api-oht-staging.binarymarvels.com",
       "randomuser.me",
-      "affairs-fire-itself-brothers.trycloudflare.com",
-      "api.oqt-staging.mytutorhub.co",
-      "api.oqt-pre-prod.binarymarvels.com",
-      "api.oqt.binarymarvels.com",
+      "affairs-fire-itself-brothers.trycloudflare.com",
     ],
   },
 });
