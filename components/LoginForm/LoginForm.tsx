@@ -17,11 +17,11 @@ function LoginForm() {
   const { mutate, isLoading } = useMutation((data: any) => Login(data), {
     // res?.User?.username !== 'demo-admin' && process.env.NEXT_PUBLIC_ENV === 'Development'
     onSuccess: (res: any) => {
-      const user = res?.User;
+      // const user = res?.User;
 
-      const isDemoAdmin = user?.role === 'ADMIN'
-        && user?.username === 'demo-admin'
-        && process.env.NEXT_PUBLIC_ENV === 'Development';
+      // const isDemoAdmin = user?.role === 'ADMIN'
+      //   && user?.username === 'demo-admin'
+      //   && process.env.NEXT_PUBLIC_ENV === 'Development';
 
       // const canLogin = user?.role === 'STUDENT' || user?.role === 'TEACHER' || isDemoAdmin;
       // if (!canLogin) {
@@ -31,7 +31,7 @@ function LoginForm() {
       //       marginTop: '55px',
       //     },
       //   });
-      // } else 
+  // } else
 
 // if (res.User.profileStatus === true) {
         localStorage.setItem('toheeda-academy', JSON.stringify(res));
@@ -42,7 +42,7 @@ function LoginForm() {
         } else {
           router.push('/dashboard');
         }
-      // } 
+// }
 // else {
 //         message.error({
 //           content: 'Your profile is not completed, Please contact admin!',
