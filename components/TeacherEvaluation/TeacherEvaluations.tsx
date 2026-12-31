@@ -35,7 +35,7 @@ const PAGE_SIZE = 10;
 
 // toolbar controls: one height, radius and border
 const TOOLBAR_TEACHER_CLASS = [
-  '!p-0 !h-[36px] rounded-[8px] border-[#d9d9d9] hover:border-[#029385] w-full',
+  '!p-0 !h-[36px] rounded-[8px] border-[#d9d9d9] hover:border-[#F1AB16] w-full',
   '[&_.ant-select-selector]:!h-[34px] [&_.ant-select-selector]:!items-center',
   '[&_.ant-select-selector]:!px-[11px] [&_.ant-select-selector]:!text-[14px]',
   '[&_.ant-select-selection-item]:!text-[rgba(0,0,0,0.88)]',
@@ -219,7 +219,7 @@ function TeacherEvaluations() {
   return (
     <div className="w-full bg-white">
       <div className="flex justify-between items-center gap-3 flex-wrap border-[1px] border-t-[0px] border-x-[0px] border-solid border-[#E5E5EA] min-h-[72px] px-3 py-2">
-        <h1 className="text-[15px] font-bold leading-[25px] text-[#029385]">
+        <h1 className="text-[15px] font-bold leading-[25px] text-[#F1AB16]">
           {isStaff ? 'Teacher Evaluations' : 'My Monthly Evaluations'}
         </h1>
         <div className="flex items-center gap-2 flex-wrap mobile:w-full">
@@ -262,7 +262,7 @@ function TeacherEvaluations() {
               <Button
                 type="primary"
                 icon={<PlusOutlined />}
-                className={`${TOOLBAR_BUTTON_CLASS} !bg-[#029385] hover:!bg-[#027a6e]`}
+                className={`${TOOLBAR_BUTTON_CLASS} !bg-[#F1AB16] hover:!bg-[#F1AB16]`}
                 onClick={openNew}
               >
                 New Evaluation

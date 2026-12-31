@@ -19,7 +19,7 @@ function StarRating({ value }: { value: number }) {
               index === 0 ? 'rounded-l-lg' : index === 4 ? 'rounded-r-lg' : ''
             }`}
             style={{
-              backgroundColor: full || partial ? '#009688' : '#f5f5f5',
+              backgroundColor: full || partial ? '#F1AB16' : '#f5f5f5',
               border: '1px solid #d1d5db',
             }}
           >
@@ -100,7 +100,7 @@ function TeachersRating({ selectedTeacher }: { selectedTeacher: number | null | 
               <Progress
                 percent={totalRatings > 0 ? (rating.count / totalRatings) * 100 : 0}
                 showInfo={false}
-                strokeColor="#009688"
+                strokeColor="#F1AB16"
                 strokeLinecap="butt"
               />
             </div>

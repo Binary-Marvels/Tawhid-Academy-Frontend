@@ -69,7 +69,7 @@ function Timezone({ setActiveTimezone, activeTimezone, setIsSidebarOpen }: Timez
       {timezoneAbbreviation && (
         <div
           className={`absolute w-[20px] h-[9px] rounded-sm p-[1px] top-[3px] right-[20px] text-[7px] flex items-center justify-center font-semibold ${
-            activeTimezone ? 'bg-white text-primary_color' : 'bg-[#FF3B30] text-white'
+            activeTimezone ? 'bg-white text-[#F1AB16]' : 'bg-[#FF3B30] text-white'
           }`}
         >
           {timezoneAbbreviation}

@@ -312,8 +312,8 @@ function SupplicationForm({
               htmlType="submit"
               loading={isSubmitting}
               style={{
-                  background: '#029385',
-                  color: '#FFF',
+                  background: '#F1AB16',
+                  color: '#FFFFFF',
                   border: 'none',
                   borderRadius: '4.5px',
                   height: '36px',

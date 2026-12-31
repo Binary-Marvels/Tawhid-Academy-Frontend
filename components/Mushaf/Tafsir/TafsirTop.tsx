@@ -87,9 +87,9 @@ export function TafsirHeader({
           type="text"
           aria-label="Close"
           onClick={onClose}
-          className="!w-[32px] !h-[32px] !min-w-0 !p-0 !gap-0 !flex !items-center !justify-center !shrink-0 !rounded-[8px] !border-0 !shadow-none !bg-[rgba(2,147,133,0.3)] hover:!bg-[rgba(2,147,133,0.3)]"
+          className="!w-[32px] !h-[32px] !min-w-0 !p-0 !gap-0 !flex !items-center !justify-center !shrink-0 !rounded-[8px] !border-0 !shadow-none !bg-[rgba(241, 171, 22,0.3)] hover:!bg-[rgba(241, 171, 22,0.3)]"
         >
-          <CloseOutlined className="text-[13px] text-[#029385]" />
+          <CloseOutlined className="text-[13px] text-[#F1AB16]" />
         </Button>
       </div>
       {verse && <Divider />}
@@ -141,7 +141,7 @@ function TafsirTop({
       <div className="flex-1 min-w-0 flex flex-col items-start gap-[16px] pl-[12px]">
         <div className="h-[16px] flex items-center gap-[15px] [&_.ant-image]:!flex [&_.ant-image]:!items-center [&_.ant-image-img]:!block [&_.anticon]:!flex [&_.anticon]:!items-center">
           {isCompleted && (
-            <span className="w-[16px] h-[16px] flex items-center justify-center rounded-full bg-[#008484]">
+            <span className="w-[16px] h-[16px] flex items-center justify-center rounded-full bg-[#F1AB16]">
               <CheckOutlined className="text-[9px] text-white" />
             </span>
           )}
@@ -152,7 +152,7 @@ function TafsirTop({
             onClick={audio.onClick}
           >
             {audio.isPlaying
-              ? <PauseOutlined className="text-[15px] text-[#008484]" />
+              ? <PauseOutlined className="text-[15px] text-[#F1AB16]" />
               : <Image preview={false} src="/assets/icons/play.svg" alt="Play" />}
           </Button>
           <BookmarkButton verseKey={verse.verseKey} verse={verse.quranVerse} />
@@ -194,7 +194,7 @@ function TafsirTop({
                 onClick={() => onChangeWord(null)}
                 className={`${ICON_BUTTON} !shrink-0 self-start`}
               >
-                <CloseOutlined className="text-[10px] text-[#029385]" />
+                <CloseOutlined className="text-[10px] text-[#F1AB16]" />
               </Button>
             </div>
             <Button

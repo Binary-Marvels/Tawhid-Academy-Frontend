@@ -41,7 +41,7 @@ function Notifications({ onClose }: any) {
       label: (
         <div className="flex flex-row gap-x-2 w-max">
           <NotificationSlotIcon
-            fill={activeTab === 'slot' ? '#0755ba' : '#6B7A99'}
+            fill={activeTab === 'slot' ? '#F1AB16' : '#6B7A99'}
           />
           <div className="pt-[3px]">Slots</div>
         </div>
@@ -52,7 +52,7 @@ function Notifications({ onClose }: any) {
       label: (
         <div className="flex flex-row gap-x-2 w-max">
           <NotificationUpdate
-            fill={activeTab === 'updates' ? '#0755ba' : '#6B7A99'}
+            fill={activeTab === 'updates' ? '#F1AB16' : '#6B7A99'}
           />
           <div className="pt-[3px]">Updates</div>
         </div>

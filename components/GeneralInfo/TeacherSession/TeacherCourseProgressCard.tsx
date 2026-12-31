@@ -46,7 +46,7 @@ export default function TeacherCourseProgressCard({
 
       <div className="flex h-full justify-end items-end">
         {completed ? (
-          <div className="bg-[#029385] text-white !rounded-[4.5px] p-[6px] text-[12px] leading-[12px] font-normal">
+          <div className="bg-[#F1AB16] text-white !rounded-[4.5px] p-[6px] text-[12px] leading-[12px] font-normal">
             Completed
           </div>
         ) : (

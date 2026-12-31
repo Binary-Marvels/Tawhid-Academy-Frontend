@@ -265,7 +265,7 @@ function AddActivity() {
               htmlType="submit"
               loading={isLoading}
               style={{
-                background: '#029385',
+                background: '#F1AB16',
                 color: '#FFFFFF',
                 border: 'none',
                 borderRadius: '8px',

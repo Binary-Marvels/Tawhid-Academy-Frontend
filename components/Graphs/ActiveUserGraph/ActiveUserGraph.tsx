@@ -64,7 +64,7 @@ function ActiveUserGraph() {
         <Progress
           percent={parseFloat(percent.toFixed(2))}
           showInfo={false}
-          strokeColor="#029385"
+          strokeColor="#067460"
         />
       </div>
     );
@@ -89,7 +89,7 @@ function ActiveUserGraph() {
           <div className="flex flex-row gap-4 justify-center items-center h-full pt-2 text-[13px] leading-[100%] font-medium text-text_black_70 mobile:text-[11px]">
             <div className="flex justify-between items-center pb-2">
               <span className="flex justify-center items-center gap-2">
-                <div className="rounded-full h-[10px] w-[10px] mobile:h-[8px] mobile:w-[8px] bg-[#029385]" />
+                <div className="rounded-full h-[10px] w-[10px] mobile:h-[8px] mobile:w-[8px] bg-[#067460]" />
                 Active Status
               </span>
             </div>

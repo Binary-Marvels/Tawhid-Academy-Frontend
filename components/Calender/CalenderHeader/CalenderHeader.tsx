@@ -372,7 +372,7 @@ function CalenderHeader({
                       <CloseOutlined
                         className={
                           teacherId
-                            ? '!text-[#fff] bg-primary_color text-[14px]'
+                            ? '!text-white bg-primary_color text-[14px]'
                             : '!text-[#000] bg-white text-[14px]'
                         }
                       />
@@ -420,7 +420,7 @@ function CalenderHeader({
               currentDateMonthView === title
               || currentDateWeekView === title
               || currentDateDayView === title
-                ? 'flex justify-center items-center !text-[14px] font-[700] text-primary_color'
+                ? 'flex justify-center items-center !text-[14px] font-[700] text-[#F1AB16]'
                 : 'flex justify-center items-center !text-[14px] font-[500] text-text_color'
             }
           >
@@ -455,7 +455,7 @@ function CalenderHeader({
             className={
               currentView !== 'timeGridDay'
                 ? 'flex justify-center items-center text-[14px] font-[700] text-text_color rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970] '
-                : 'text-primary_color  hover:text-primary_color flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
+                : 'text-[#F1AB16]  hover:text-[#F1AB16] flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
             }
             style={{
               borderTopLeftRadius: '21px',
@@ -474,7 +474,7 @@ function CalenderHeader({
             className={
               currentView !== 'timeGridWeek'
                 ? 'flex justify-center items-center text-[14px] font-[700] text-text_color !rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970] '
-                : 'text-primary_color  hover:text-primary_color flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
+                : 'text-[#F1AB16]  hover:text-[#F1AB16] flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
             }
           >
             Week
@@ -489,7 +489,7 @@ function CalenderHeader({
             className={
               currentView !== 'dayGridMonth'
                 ? 'flex justify-center items-center text-[14px] font-[700] text-text_color rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970] '
-                : 'text-primary_color  hover:text-primary_color flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
+                : 'text-[#F1AB16]  hover:text-[#F1AB16] flex justify-center items-center text-[14px] font-[700]  rounded-[0px] py-[18px] px-[15px]  border-[#6b7a9970] hover:!border-[#6b7a9970]  '
             }
             style={{
               borderTopRightRadius: '21px',

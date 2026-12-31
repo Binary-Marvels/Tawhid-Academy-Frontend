@@ -87,7 +87,7 @@ export function SettingsCheckboxRow({
         aria-label={label}
         checked={checked}
         onChange={(event) => onChange(event.target.checked)}
-        className="[&_.ant-checkbox-inner]:!w-[20px] [&_.ant-checkbox-inner]:!h-[20px] [&_.ant-checkbox-inner]:!rounded-[5px] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!bg-[#008484] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!border-[#008484]"
+        className="[&_.ant-checkbox-inner]:!w-[20px] [&_.ant-checkbox-inner]:!h-[20px] [&_.ant-checkbox-inner]:!rounded-[5px] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!bg-[#F1AB16] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!border-[#F1AB16]"
       />
     </SettingsRow>
   );

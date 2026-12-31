@@ -360,7 +360,7 @@ export default function RateTeacherModal({
           <Button
             type="primary"
             onClick={onClose}
-            className="w-full !h-[45px] !bg-[#137451] !border-none !rounded-[4.5px] font-roboto font-semibold text-[16px] text-white"
+            className="w-full !h-[45px] !bg-[#F1AB16] !border-none !rounded-[4.5px] font-roboto font-semibold text-[16px] text-white"
           >
             Close
           </Button>
@@ -388,7 +388,7 @@ export default function RateTeacherModal({
                 });
               }}
               disabled={!canSubmit}
-              className="flex-1 !h-[45px] !bg-[#137451] !border-none !rounded-[4.5px] font-roboto font-semibold text-[16px] text-white"
+              className="flex-1 !h-[45px] !bg-[#F1AB16] !border-none !rounded-[4.5px] font-roboto font-semibold text-[16px] text-white"
             >
               Submit Rating
             </Button>

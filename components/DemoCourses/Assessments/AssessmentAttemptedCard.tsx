@@ -84,7 +84,7 @@ function AssessmentAttemptedCard({ index, cardData }: { index: any; cardData: an
               className="rounded-full object-cover !h-[35px] !w-[35px]"
             />
           ) : (
-            <div className="h-[35px] w-[35px] aspect-square flex items-center justify-center rounded-full bg-primary_color text-[#fff] text-[18px] font-bold">
+            <div className="h-[35px] w-[35px] aspect-square flex items-center justify-center rounded-full bg-primary_color text-white text-[18px] font-bold">
               {firstLetter}
             </div>
           )}

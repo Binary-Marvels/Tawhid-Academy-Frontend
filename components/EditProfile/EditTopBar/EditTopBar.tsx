@@ -56,7 +56,7 @@ function EditTopBar({
           <div className="w-fit flex items-center gap-x-[20px]">
             <Button
               onClick={handleBack}
-              className="flex justify-center items-center w-[20px]  border-2 border-solid  border-primary_color hover:!border-primary_color   cursor-pointer  text-primary_color  hover:!bg-primary_color hover:!text-white rounded-[5px]"
+              className="flex justify-center items-center w-[20px]  border-2 border-solid  border-primary_color hover:!border-primary_color   cursor-pointer  text-[#F1AB16]  hover:!bg-primary_color hover:!text-white rounded-[5px]"
             >
               <ArrowLeftOutlined className="font-[700] text-[15px] " />
             </Button>
@@ -82,7 +82,7 @@ function EditTopBar({
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
                 onClick={showModal}
-                className="flex justify-center items-center  text-[18px] font-[500] !text-primary_color   gap-x-[10px] hover:!text-white  hover:!bg-primary_color py-[20px] rounded-[21px] px-[20px] mobile:px-[12px] mobile:gap-x-[2px]  mobile:text-[16px] mobile:py-[18px]  border-2 border-solid  border-primary_color hover:!border-primary_color  "
+                className="flex justify-center items-center  text-[18px] font-[500] !text-[#F1AB16]   gap-x-[10px] hover:!text-white  hover:!bg-primary_color py-[20px] rounded-[21px] px-[20px] mobile:px-[12px] mobile:gap-x-[2px]  mobile:text-[16px] mobile:py-[18px]  border-2 border-solid  border-primary_color hover:!border-primary_color  "
               >
                 <Image
                   src={

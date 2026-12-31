@@ -95,7 +95,7 @@ function CountriesChart() {
     '#AF52DE',
     '#00C7BE',
     '#FF6633',
-    '#029385',
+    '#067460',
     '#E67E22',
     '#ED66AF',
     '#1ABC9C',

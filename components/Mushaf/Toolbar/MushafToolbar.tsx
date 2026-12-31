@@ -48,7 +48,7 @@ function MushafToolbar({
 
   const modeButton = (isActive: boolean) => `!h-[28px] !flex !items-center !gap-0 !px-[12px] !py-[6px] !rounded-[6px] !border-0 !shadow-none !text-[14px] !leading-[16px] ${
     isActive
-      ? '!bg-[#008484] hover:!bg-[#008484] !text-white hover:!text-white'
+      ? '!bg-[#F1AB16] hover:!bg-[#F1AB16] !text-white hover:!text-white'
       : '!bg-transparent hover:!bg-transparent !text-[#475569] hover:!text-[#475569]'
   }`;
 

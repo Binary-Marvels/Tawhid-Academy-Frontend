@@ -206,8 +206,8 @@ function StatusGraph() {
                 onClick={() => handleClick('Week')}
                 className={
                   fontBold === 'Week'
-                    ? 'flex justify-center items-center  w-full text-[14px] font-[900]  !text-primary_color border-hidden  hover:!text-primary_color'
-                    : 'flex justify-center items-center w-full !text-[14px] font-[900]  border-hidden  hover:!text-primary_color text-text_color'
+                    ? 'flex justify-center items-center  w-full text-[14px] font-[900]  !text-[#F1AB16] border-hidden  hover:!text-[#F1AB16]'
+                    : 'flex justify-center items-center w-full !text-[14px] font-[900]  border-hidden  hover:!text-[#F1AB16] text-text_color'
                 }
               >
                 Week
@@ -217,8 +217,8 @@ function StatusGraph() {
                 onClick={() => handleClick('Month')}
                 className={
                   fontBold === 'Month'
-                    ? 'flex justify-center items-center w-full !text-[14px] font-[900] !text-primary_color border-hidden  hover:!text-primary_color'
-                    : 'flex justify-center items-center w-full !text-[14px] font-[900]  border-hidden hover:!text-primary_color !text-text_color'
+                    ? 'flex justify-center items-center w-full !text-[14px] font-[900] !text-[#F1AB16] border-hidden  hover:!text-[#F1AB16]'
+                    : 'flex justify-center items-center w-full !text-[14px] font-[900]  border-hidden hover:!text-[#F1AB16] !text-text_color'
                 }
               >
                 Month
@@ -227,8 +227,8 @@ function StatusGraph() {
                 onClick={() => handleClick('Year')}
                 className={
                   fontBold === 'Year'
-                    ? 'flex justify-center items-center w-full  text-[14px] font-[900]  !text-primary_color  hover:!text-primary_color   border-hidden  shadow-white'
-                    : 'flex justify-center items-center w-full  !text-[14px] font-[900]  border-hidden  hover:!text-primary_color  !text-text_color'
+                    ? 'flex justify-center items-center w-full  text-[14px] font-[900]  !text-[#F1AB16]  hover:!text-[#F1AB16]   border-hidden  shadow-white'
+                    : 'flex justify-center items-center w-full  !text-[14px] font-[900]  border-hidden  hover:!text-[#F1AB16]  !text-text_color'
                 }
                 type="link"
               >

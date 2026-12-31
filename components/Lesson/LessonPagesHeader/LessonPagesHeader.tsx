@@ -14,7 +14,7 @@ export default function LessonPagesHeader({
   const parsedId = id ? Number(id) : null;
   return (
     <div className="h-[60px] w-full flex flex-row justify-between items-center bg-[#FAFBFC] rounded-t-[15px] px-4">
-      <div className="flex flex-row gap-4 !text-primary_color !font-bold">
+      <div className="flex flex-row gap-4 !text-[#F1AB16] !font-bold">
         <div>
           <LeftOutlined onClick={() => router.back()} />
         </div>

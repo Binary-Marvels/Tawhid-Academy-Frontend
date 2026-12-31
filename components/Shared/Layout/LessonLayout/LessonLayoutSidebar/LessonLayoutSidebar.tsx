@@ -78,7 +78,7 @@ function LessonLayoutSidebar({
       className={
         path?.startsWith(item?.route?.split('?')[0])
           ? `w-full h-full !my-2 rounded-[10px] !bg-primary_color hover:!bg-primary_color !text-white hover:!text-white sidebar_btn`
-          : `w-full h-full !my-2 rounded-[10px] hover:!bg-[#0755ba2d] cursor-pointer bg-white !text-text_color hover:!text-text_color sidebar_btn`
+          : `w-full h-full !my-2 rounded-[10px] hover:!bg-[#F1AB162d] cursor-pointer bg-white !text-text_color hover:!text-text_color sidebar_btn`
       }
     >
       <a

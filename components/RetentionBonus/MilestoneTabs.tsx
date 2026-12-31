@@ -63,7 +63,7 @@ function Progress({ journey }: { journey: Journey }) {
     <div>
       <div className="flex gap-[5px] mb-[6px]">
         {Array.from({ length: parts.segments }, (_, i) => (
-          <span key={i} className={`h-[6px] w-[35px] rounded-full ${i < done ? 'bg-[#0E8C7B]' : 'bg-[#E3EAE8]'}`} />
+          <span key={i} className={`h-[6px] w-[35px] rounded-full ${i < done ? 'bg-[#F1AB16]' : 'bg-[#E3EAE8]'}`} />
         ))}
       </div>
       <p className="text-[13px] text-[#5D6E6A]">
@@ -80,7 +80,7 @@ function StatusPill({ status }: { status: JourneyStatus }) {
 
 function Avatar({ name }: { name: string }) {
   return (
-    <span className="shrink-0 flex items-center justify-center w-[40px] h-[40px] rounded-[8px] bg-[#E6F0EC] text-[#0E6E62] text-[13px] font-bold">
+    <span className="shrink-0 flex items-center justify-center w-[40px] h-[40px] rounded-[8px] bg-[#E6F0EC] text-[#F1AB16] text-[13px] font-bold">
       {initials(name)}
     </span>
   );
@@ -165,7 +165,7 @@ function MilestoneTabs({ overview }: { overview: RetentionOverview }) {
   const pageRows = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const payRows = payments.slice((payPage - 1) * PAGE_SIZE, payPage * PAGE_SIZE);
   const tabClass = (active: boolean) => `bg-transparent border-0 border-b-[3px] px-0 pb-[12px] mr-[30px] text-[15px] cursor-pointer ${
-    active ? 'border-[#0E8C7B] text-[#0E8C7B] font-bold' : 'border-transparent text-[#5D6E6A]'
+    active ? 'border-[#F1AB16] text-[#F1AB16] font-bold' : 'border-transparent text-[#5D6E6A]'
   }`;
 
   return (
@@ -240,7 +240,7 @@ function MilestoneTabs({ overview }: { overview: RetentionOverview }) {
                           <button
                             type="button"
                             onClick={() => setDetails(j)}
-                            className="bg-transparent border-0 p-0 text-[#0E8C7B] text-[14px] cursor-pointer hover:underline whitespace-nowrap"
+                            className="bg-transparent border-0 p-0 text-[#F1AB16] text-[14px] cursor-pointer hover:underline whitespace-nowrap"
                           >
                             View details
                           </button>

@@ -37,7 +37,7 @@ function UserShowProfile({ user }: { user: any }) {
             <div key={item?.id} className="flex justify-center items-center">
               <Tag
                 className="flex justify-center  items-center h-[25px] text-[12px]  font-[500]"
-                color="#0755ba"
+                color="#F1AB16"
               >
                 {`${item?.firstName} ${item?.lastName}`}
               </Tag>

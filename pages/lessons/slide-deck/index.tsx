@@ -66,7 +66,7 @@ function Index() {
         </div>
         <div className="w-full h-[calc(100vh-265px)]">
           <LessonPagesHeader pageTitle="Slide Deck" />
-          <div className="flex items-center gap-2 px-4 py-2 bg-blue-50 text-primary_color rounded-md border border-blue-200 w-full">
+          <div className="flex items-center gap-2 px-4 py-2 bg-blue-50 text-[#F1AB16] rounded-md border border-blue-200 w-full">
             <InfoCircleOutlined />
             <span>
               To view full screen, click on the three dots and

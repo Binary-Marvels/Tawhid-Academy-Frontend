@@ -15,16 +15,16 @@ function HowItWorksSidebar() {
       {/* How Its Works */}
       <div
         className="rounded-[10px] p-[24px]"
-        style={{ background: '#0293850D', border: '1px solid rgba(134, 134, 134, 0.2)', boxSizing: 'border-box' }}
+        style={{ background: '#F1AB160D', border: '1px solid rgba(134, 134, 134, 0.2)', boxSizing: 'border-box' }}
       >
         <div className="flex items-center gap-[10px] mb-[24px]">
           <span
             className="flex items-center justify-center w-[36px] h-[36px] rounded-full shrink-0"
-            style={{ background: 'rgba(21, 137, 114, 0.15)' }}
+            style={{ background: 'rgba(241, 171, 22, 0.15)' }}
           >
-            <GiftOutlined style={{ color: '#029385', fontSize: 18 }} />
+            <GiftOutlined style={{ color: '#F1AB16', fontSize: 18 }} />
           </span>
-          <span className="text-[16px] font-semibold" style={{ color: '#029385' }}>
+          <span className="text-[16px] font-semibold" style={{ color: '#F1AB16' }}>
             How Its Works
           </span>
         </div>
@@ -42,7 +42,7 @@ function HowItWorksSidebar() {
         )}
               <span
                 className="flex items-center justify-center w-[22px] h-[22px] rounded-full text-white text-[12px] shrink-0"
-                style={{ background: '#029385', position: 'relative' }}
+                style={{ background: '#F1AB16', position: 'relative' }}
               >
                 {i + 1}
               </span>

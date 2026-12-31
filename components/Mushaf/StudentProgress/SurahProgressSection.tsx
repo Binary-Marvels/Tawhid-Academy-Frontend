@@ -89,12 +89,12 @@ function SurahProgressSection({
             className="!w-fit !max-w-full !h-[16px] [&_.ant-select-selector]:!p-0 [&_.ant-select-selection-item]:!pr-[28px] [&_.ant-select-selection-item]:!text-[20px] [&_.ant-select-selection-item]:!leading-[16px] [&_.ant-select-selection-item]:!font-bold [&_.ant-select-selection-item]:!text-[#202224]"
           />
           <div className="w-full flex items-center justify-between gap-[8px] text-[14px] leading-[20px]">
-            <span className="text-[#029385]">Ayah Progress</span>
+            <span className="text-[#F1AB16]">Ayah Progress</span>
             <span className="text-[#475569]">{`${completed} of ${total} Ayahs`}</span>
           </div>
           <div className="w-full flex items-center gap-[8px]">
             <div className="flex-1 h-[12px] bg-[#F1F5F9] rounded-full overflow-hidden">
-              <div className="h-full bg-[#008484] rounded-full" style={{ width: `${percent}%` }} />
+              <div className="h-full bg-[#F1AB16] rounded-full" style={{ width: `${percent}%` }} />
             </div>
             <span className="shrink-0 text-[14px] leading-[20px] text-[#475569]">{`${percent}%`}</span>
           </div>

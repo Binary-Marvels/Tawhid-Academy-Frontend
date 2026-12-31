@@ -39,7 +39,7 @@ function ReadMoreHtml({
         <button
           type="button"
           onClick={() => setExpanded(!expanded)}
-          className={`!text-[#029385] underline cursor-pointer hover:!text-[#029385] !font-bold transition bg-transparent border-none p-0 ${buttonStyle}`}
+          className={`!text-[#F1AB16] underline cursor-pointer hover:!text-[#F1AB16] !font-bold transition bg-transparent border-none p-0 ${buttonStyle}`}
           style={{ background: 'none', border: 'none' }}
         >
           {expanded ? 'Read less' : 'Read more'}

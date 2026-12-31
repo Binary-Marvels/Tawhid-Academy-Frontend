@@ -231,7 +231,7 @@ function AttemptQuiz({ onQuizLoad }: AttemptQuizProps) {
             />
           </div>
           <div className="w-full flex justify-between items-end py-3">
-            <p className="text-[18px] text-[#029385]">
+            <p className="text-[18px] text-[#F1AB16]">
               Question No.
               {currentIndex + 1}
             </p>
@@ -266,13 +266,13 @@ function AttemptQuiz({ onQuizLoad }: AttemptQuizProps) {
                 </Button>
               </div>
               <div className="flex flex-wrap gap-2 items-center">
-                <div className="px-3 py-1.5 bg-[#029385] text-white text-sm font-medium rounded-md shadow-sm">
+                <div className="px-3 py-1.5 bg-[#F1AB16] text-white text-sm font-medium rounded-md shadow-sm">
                   Lesson:
                   {' '}
                   {quizData?.data?.lesson?.title || '--'}
                 </div>
               </div>
-              <div className="px-4 py-2 bg-[#0293851A] text-[#029385] rounded-lg border border-[#029385]">
+              <div className="px-4 py-2 bg-[#F1AB161A] text-[#F1AB16] rounded-lg border border-[#F1AB16]">
                 <span className="text-sm font-medium">Student: </span>
                 <span className="font-semibold">
                   {quizData?.data?.quizAttempt?.Student
@@ -290,7 +290,7 @@ function AttemptQuiz({ onQuizLoad }: AttemptQuizProps) {
               disabled
               dir="ltr"
               value={currentQuestion?.title}
-              className={`!bg-transparent !text-[#029385] !font-[500] border-[0px] !min-h-[32px] max-h-[120px] overflow-auto !border-transparent rounded-[10px] !p-3 w-[70%] !text-left ${isArabic(currentQuestion?.title)}`}
+              className={`!bg-transparent !text-[#F1AB16] !font-[500] border-[0px] !min-h-[32px] max-h-[120px] overflow-auto !border-transparent rounded-[10px] !p-3 w-[70%] !text-left ${isArabic(currentQuestion?.title)}`}
               style={{
                 lineHeight: 1.4,
                 padding: '10px 11px',

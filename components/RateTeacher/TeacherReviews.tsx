@@ -94,13 +94,13 @@ const getReviewScore = (answers?: RatingAnswer[]): number | null => {
 function FeedbackIllustration() {
   return (
     <div className="relative mx-auto my-4 h-[110px] w-[180px]">
-      <span className="absolute left-1/2 top-1/2 flex h-[76px] w-[76px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#0E8A74] text-[32px] text-white">
+      <span className="absolute left-1/2 top-1/2 flex h-[76px] w-[76px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#F1AB16] text-[32px] text-white">
         <StarFilled />
       </span>
       <span className="absolute left-[8px] top-[22px] text-[16px] text-[#E5533D]">✦</span>
-      <span className="absolute right-[6px] top-[8px] text-[12px] text-[#0E8A74]">✦</span>
+      <span className="absolute right-[6px] top-[8px] text-[12px] text-[#F1AB16]">✦</span>
       <span className="absolute right-[22px] top-[48px] text-[10px] text-[#F5A623]">✦</span>
-      <span className="absolute bottom-[10px] left-[22px] text-[12px] text-[#0E8A74]">✦</span>
+      <span className="absolute bottom-[10px] left-[22px] text-[12px] text-[#F1AB16]">✦</span>
       <span className="absolute bottom-[18px] right-[36px] text-[14px] text-[#E5533D]">✦</span>
     </div>
   );

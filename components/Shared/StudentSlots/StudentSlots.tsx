@@ -176,7 +176,7 @@ function StudentSlots({ user, edit, getMe }: { user: any; edit?: boolean; getMe:
               <div key={`${slot?.id}-${index}`} className="flex justify-center items-center">
                 <Tag
                   className="flex justify-center  items-center h-[25px] w-[150px] text-[12px]  font-[500] "
-                  color="#0755ba"
+                  color="#F1AB16"
                 >
                   {`${slot?.slotStart} - ${slot?.slotEnd}`}
                 </Tag>

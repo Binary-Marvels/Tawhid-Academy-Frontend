@@ -37,7 +37,7 @@ function Statuses() {
 
   const chartLabels = ['Demo Classes', 'Converted Demos'];
   const chartSeries = [totalDemos, convertedDemos];
-  const chartColors = ['#009688', '#FF7043'];
+  const chartColors = ['#067460', '#FF7043'];
 
   const options = {
     chart: {
@@ -106,7 +106,7 @@ function Statuses() {
                 xl={20}
                 className="flex items-center gap-2"
               >
-                <div className="w-[10px] h-[10px] bg-[#009688] rounded-full" />
+                <div className="w-[10px] h-[10px] bg-[#067460] rounded-full" />
                 <span className="text-[13px] font-medium text-text_black_70">
                   Demo Classes
                 </span>

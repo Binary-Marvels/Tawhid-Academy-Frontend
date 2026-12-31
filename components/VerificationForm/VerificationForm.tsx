@@ -68,7 +68,7 @@ function VerificationForm() {
         )}
 
         {status === 'success' && (
-          <p className="!text-center !text-[15px] !font-medium !text-[#01A49E]">{message}</p>
+          <p className="!text-center !text-[15px] !font-medium !text-[#F1AB16]">{message}</p>
         )}
 
         {status === 'error' && (

@@ -133,7 +133,7 @@ function ActivitiesCompletedTable() {
             router.push('?tab=activities');
           }}
               style={{ border: '1px solid #86868633' }}
-              className="bg-[#F9F8F8] text-[#029385] text-[12px] leading-[16px] font-medium rounded-[5px]"
+              className="bg-[#F9F8F8] text-[#F1AB16] text-[12px] leading-[16px] font-medium rounded-[5px]"
             >
               View Full Progress
             </Button>

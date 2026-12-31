@@ -35,7 +35,7 @@ function RecentProgressList({
             aria-pressed={item.chapterId === selectedChapterId}
             title={`Open Surah ${item.name} in Surah Progress`}
             className={`w-full min-h-[60px] flex items-center gap-[8px] p-[6px] -mx-[6px] text-left border-0 rounded-[8px] cursor-pointer transition-colors ${
-              item.chapterId === selectedChapterId ? 'bg-[#E6F4F4]' : 'bg-transparent hover:bg-[#F8FAFC]'
+              item.chapterId === selectedChapterId ? 'bg-[#FDF3DC]' : 'bg-transparent hover:bg-[#F8FAFC]'
             }`}
           >
             {/* surah name calligraphy, as in the surah banner */}

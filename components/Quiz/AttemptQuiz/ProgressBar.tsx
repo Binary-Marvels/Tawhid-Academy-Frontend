@@ -54,10 +54,10 @@ function ProgressBar({
     );
     let bgColor = 'bg-[#B3B3B3] text-white font-semiBold text-[1.1rem]'; // default: upcoming
     if (isAnswered) {
-      bgColor = 'bg-[#0755BA] text-white  font-semiBold text-[1.1rem]'; // completed
+      bgColor = 'bg-[#067460] text-white  font-semiBold text-[1.1rem]'; // completed
     }
     if (i === currentStep) {
-      bgColor = 'bg-[#029385] text-white font-semiBold text-[1.1rem]'; // current
+      bgColor = 'bg-[#F1AB16] text-white font-semiBold text-[1.1rem]'; // current
     }
 
     return {

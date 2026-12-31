@@ -81,7 +81,7 @@ function TeacherSalaryGraph() {
       },
     },
     style: {
-      fill: '#029385',
+      fill: '#F1AB16',
       radiusTopLeft: 20,
       radiusTopRight: 20,
     },

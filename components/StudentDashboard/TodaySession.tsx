@@ -107,7 +107,7 @@ function TodaySession({ session, loading }: TodaySessionProps) {
   const mushafTiles: StatTileProps[] = [
     {
       icon: '/assets/icons/ayah-read.svg',
-      iconBg: '#1589721A',
+      iconBg: '#F1AB161A',
       completed: mushafProgress?.completedVerses || 0,
       total: 6236,
       label: 'Ayahs Read',

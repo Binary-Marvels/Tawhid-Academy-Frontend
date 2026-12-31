@@ -35,7 +35,7 @@ function UnAssessmentAttemptedCard({ index, cardData }: { index: any; cardData: 
               className="rounded-full object-cover !h-[35px] !w-[35px]"
             />
           ) : (
-            <div className="h-[35px] w-[35px] aspect-square flex items-center justify-center rounded-full bg-primary_color text-[#fff] text-[18px] font-bold flex-shrink-0">
+            <div className="h-[35px] w-[35px] aspect-square flex items-center justify-center rounded-full bg-primary_color text-white text-[18px] font-bold flex-shrink-0">
               {firstLetter}
             </div>
           )}

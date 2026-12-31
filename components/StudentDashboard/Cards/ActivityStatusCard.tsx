@@ -47,7 +47,7 @@ function StatusIcon({ checked, color }: { checked: boolean; color: string }) {
       <div
         className="flex items-center justify-center shrink-0"
         style={{
-          width: 12, height: 12, borderRadius: '50%', background: '#029385',
+          width: 12, height: 12, borderRadius: '50%', background: '#067460',
         }}
       >
         <CheckOutlined style={{ fontSize: 7, color: '#FFFFFF' }} />

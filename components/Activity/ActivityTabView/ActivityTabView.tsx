@@ -182,7 +182,7 @@ function ActivityTabView({
                   flexShrink: 0,
                   padding: 0,
                   background: 'none',
-                  border: `2.5px solid ${isSelected ? '#029385' : 'transparent'}`,
+                  border: `2.5px solid ${isSelected ? '#F1AB16' : 'transparent'}`,
                   borderRadius: '8px',
                   cursor: 'pointer',
                   position: 'relative',
@@ -218,7 +218,7 @@ function ActivityTabView({
                       position: 'absolute',
                       top: '4px',
                       right: '4px',
-                      color: '#029385',
+                      color: '#F1AB16',
                       fontSize: '14px',
                       background: '#fff',
                       borderRadius: '50%',
@@ -277,7 +277,7 @@ function ActivityTabView({
                 <button
                   type="button"
                   onClick={() => setShowFullDescription(!showFullDescription)}
-                  className="mt-2 text-primary_color font-medium bg-transparent border-none cursor-pointer p-0"
+                  className="mt-2 text-[#F1AB16] font-medium bg-transparent border-none cursor-pointer p-0"
                 >
                   {showFullDescription ? 'Read Less' : 'Read More'}
                 </button>
@@ -301,7 +301,7 @@ function ActivityTabView({
             {!currentAttempt && (
               <Button
                 style={{
-                  background: '#029385',
+                  background: '#F1AB16',
                   border: 'none',
                   width: '124px',
                   height: '40px',
@@ -322,7 +322,7 @@ function ActivityTabView({
             {currentStatus === 'ASSIGNED' && (
               <Button
                 style={{
-                  background: '#029385',
+                  background: '#F1AB16',
                   border: 'none',
                   width: '124px',
                   height: '40px',

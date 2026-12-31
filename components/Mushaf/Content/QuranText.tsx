@@ -71,7 +71,7 @@ const pageFont = (page: number, style: ArabicStyle, isV1 = false): QuranFont => 
 
 // word being recited by the audio player; kept here (not in utils/) so tailwind generates it.
 // background too, because text colour alone is lost on tajweed's coloured glyphs
-const PLAYING_WORD = '!text-[#008484] bg-[#CCE6E6]';
+const PLAYING_WORD = '!text-[#F1AB16] bg-[#FBE3B0]';
 
 const loadedFonts = new Set<string>();
 const LONG_PRESS_DELAY = 450;
@@ -352,7 +352,7 @@ function QuranText({
         key={word?.id}
         className={`relative text-inherit rounded-[6px] transition-colors duration-150 ${
           belowTexts?.length ? 'align-top mx-[4px] text-center' : 'align-baseline'
-        } ${isInteractive || selectWordOnClick ? 'cursor-pointer hover:text-[#008484]' : ''} ${
+        } ${isInteractive || selectWordOnClick ? 'cursor-pointer hover:text-[#F1AB16]' : ''} ${
           isPlayingWord ? PLAYING_WORD : ''
         }`}
         aria-current={isPlayingWord ? 'true' : undefined}

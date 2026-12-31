@@ -9,7 +9,7 @@ import {
   wasAmended,
 } from './evaluationUtils';
 
-const BRAND: [number, number, number] = [2, 147, 133];
+const BRAND: [number, number, number] = [241, 171, 22];
 const TEXT: [number, number, number] = [47, 47, 47];
 const MUTED: [number, number, number] = [110, 110, 115];
 const STAR_FILLED: [number, number, number] = [245, 166, 35];

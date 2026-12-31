@@ -23,7 +23,7 @@ function QuizTabs({ active, onChange }: QuizTabsProps) {
           onClick={() => onChange(tab.key)}
           className={`py-3 text-[14px] font-medium bg-transparent border-0 border-b-2 border-solid cursor-pointer ${
             active === tab.key
-              ? 'text-[#029385] border-[#029385]'
+              ? 'text-[#F1AB16] border-[#F1AB16]'
               : 'text-text_color_secondary border-transparent'
           }`}
         >

@@ -43,7 +43,7 @@ function OnlineOfflineUserGraph() {
         <Progress
           percent={parseFloat(percent?.toFixed(2))}
           showInfo={false}
-          strokeColor="#029385"
+          strokeColor="#067460"
         />
       </div>
     );
@@ -80,7 +80,7 @@ function OnlineOfflineUserGraph() {
           <div className="h-full w-full pt-2 text-[13px] leading-[100%] font-medium text-text_black_70">
             <div className="flex justify-between items-center pb-2">
               <span className="flex justify-center items-center gap-2">
-                <div className="rounded-full h-[10px] w-[10px] bg-[#029385]" />
+                <div className="rounded-full h-[10px] w-[10px] bg-[#067460]" />
                 Online
               </span>
               <span>{onlineSummary?.TOTAL?.online}</span>

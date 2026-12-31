@@ -62,7 +62,7 @@ function TeacherEvaluationView({ evaluationId, onClose, onEdit }: TeacherEvaluat
       open={!!evaluationId}
       onCancel={onClose}
       width={760}
-      title={<span className="text-[18px] font-semibold text-[#029385]">Monthly Evaluation</span>}
+      title={<span className="text-[18px] font-semibold text-[#F1AB16]">Monthly Evaluation</span>}
       footer={(
         <div className="flex justify-end gap-2 flex-wrap">
           {isStaff && (
@@ -73,7 +73,7 @@ function TeacherEvaluationView({ evaluationId, onClose, onEdit }: TeacherEvaluat
           {canAmend && (
             <Button onClick={() => onEdit(evaluation!)}>Amend</Button>
           )}
-          <Button type="primary" className="!bg-[#029385]" onClick={onClose}>
+          <Button type="primary" className="!bg-[#F1AB16]" onClick={onClose}>
             Close
           </Button>
         </div>

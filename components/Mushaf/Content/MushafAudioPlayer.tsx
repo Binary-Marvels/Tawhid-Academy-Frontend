@@ -401,11 +401,11 @@ function MushafAudioPlayer({
           >
             <span className="absolute left-0 right-0 top-[6px] h-[4px] rounded-full bg-[#1E293B] opacity-70" />
             <span
-              className="absolute left-0 top-[6px] h-[4px] rounded-full bg-[#008484] opacity-70"
+              className="absolute left-0 top-[6px] h-[4px] rounded-full bg-[#F1AB16] opacity-70"
               style={{ width: `${progress}%` }}
             />
             <span
-              className="absolute top-[0.5px] w-[15px] h-[15px] -ml-[7.5px] rounded-full bg-[#008484]"
+              className="absolute top-[0.5px] w-[15px] h-[15px] -ml-[7.5px] rounded-full bg-[#F1AB16]"
               style={{ left: `${progress}%` }}
             />
           </div>

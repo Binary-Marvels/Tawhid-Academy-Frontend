@@ -291,7 +291,7 @@ function EditActivity() {
               htmlType="submit"
               loading={isUpdating}
               style={{
-                background: '#029385', color: '#FFF', border: 'none', borderRadius: 8, height: 44, padding: '0 40px',
+                background: '#F1AB16', color: '#FFFFFF', border: 'none', borderRadius: 8, height: 44, padding: '0 40px',
               }}
             >
               Update

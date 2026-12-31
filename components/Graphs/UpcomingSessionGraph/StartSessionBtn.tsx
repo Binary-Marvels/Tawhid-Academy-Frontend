@@ -79,7 +79,7 @@ export default function StartSessionBtn({ slotData }: { slotData: SlotDataTypes 
     <div className="flex gap-4 items-center">
       {slotType !== 'DEMO' ? (
         <Button
-          className="bg-[#029385] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors tablet:text-[11px] tablet:!leading-[11px] tablet:!px-2"
+          className="bg-[#F1AB16] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors tablet:text-[11px] tablet:!leading-[11px] tablet:!px-2"
           onClick={() => mutate()}
           loading={isLoading}
         >
@@ -92,7 +92,7 @@ export default function StartSessionBtn({ slotData }: { slotData: SlotDataTypes 
       ) : (
         !hideButton && (
           <Button
-            className="bg-[#029385] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors tablet:text-[11px] tablet:!leading-[11px] tablet:!px-2"
+            className="bg-[#F1AB16] !p-0 !px-4 text-white rounded-md text-[12px] !leading-3 font-medium transition-colors tablet:text-[11px] tablet:!leading-[11px] tablet:!px-2"
             onClick={() => mutate()}
             loading={isLoading}
           >

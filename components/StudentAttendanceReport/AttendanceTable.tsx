@@ -124,7 +124,7 @@ function RemarkCell({ status, remark }: { status: AttendanceStatus | string; rem
     return (
       <CheckCircleFilled
         style={{
-          color: '#029385',
+          color: '#F1AB16',
           fontSize: 18,
         }}
       />

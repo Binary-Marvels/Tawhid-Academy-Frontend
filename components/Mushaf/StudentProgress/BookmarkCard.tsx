@@ -88,14 +88,14 @@ function BookmarkCard({
             type="text"
             aria-label="Remove bookmark"
             onClick={onRemove}
-            className="!w-[35px] !h-[35px] !min-w-0 !p-0 !flex !items-center !justify-center !rounded-[5px] !bg-[#029385] hover:!bg-[#029385]"
+            className="!w-[35px] !h-[35px] !min-w-0 !p-0 !flex !items-center !justify-center !rounded-[5px] !bg-[#F1AB16] hover:!bg-[#F1AB16]"
           >
             <Image preview={false} src="/assets/icons/bookmark-filled.svg" alt="" className="brightness-0 invert" />
           </Button>
         ) : (
           <span
             aria-label="Bookmarked"
-            className="w-[35px] h-[35px] flex items-center justify-center rounded-[5px] bg-[#029385]"
+            className="w-[35px] h-[35px] flex items-center justify-center rounded-[5px] bg-[#F1AB16]"
           >
             <Image preview={false} src="/assets/icons/bookmark-filled.svg" alt="" className="brightness-0 invert" />
           </span>
@@ -103,7 +103,7 @@ function BookmarkCard({
         <div className="flex items-center gap-[15px]">
           <span
             className={`w-[16px] h-[16px] flex items-center justify-center rounded-full ${
-              completedAt ? 'bg-[#008484]' : 'bg-[#868686]'
+              completedAt ? 'bg-[#F1AB16]' : 'bg-[#868686]'
             }`}
           >
             <CheckOutlined className="text-[9px] text-white" />
@@ -115,7 +115,7 @@ function BookmarkCard({
             className="!w-[24px] !h-[24px] !min-w-0 !p-0 !flex !items-center !justify-center !border-0 !shadow-none !bg-transparent"
           >
             {audio.isPlaying
-              ? <PauseOutlined className="text-[15px] text-[#008484]" />
+              ? <PauseOutlined className="text-[15px] text-[#F1AB16]" />
               : <Image preview={false} src="/assets/icons/play.svg" alt="" />}
           </Button>
         </div>

@@ -59,7 +59,7 @@ function TeacherAssigned({ courseId = undefined, subjectId = undefined }: Teache
                 className="!h-[50px] !w-[50px] rounded-full object-cover"
               />
             ) : (
-              <div className="h-[50px] w-[50px] rounded-full bg-[#029385] flex items-center justify-center text-white text-[20px] font-semibold">
+              <div className="h-[50px] w-[50px] rounded-full bg-[#F1AB16] flex items-center justify-center text-white text-[20px] font-semibold">
                 {(
                   user?.Teacher?.firstName?.[0]
                   || user?.Teacher?.lastName?.[0]

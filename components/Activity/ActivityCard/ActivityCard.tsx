@@ -68,7 +68,7 @@ function ActivityCard({ card }: { card: ActivityCardProps }) {
             </span>
           </div>
           {demoCount > 0 && (
-            <span className="text-[12px] font-[500] leading-[13px] text-[#029385]">
+            <span className="text-[12px] font-[500] leading-[13px] text-[#F1AB16]">
               {demoCount}
               {' '}
               Demo
@@ -108,7 +108,7 @@ function ActivityCard({ card }: { card: ActivityCardProps }) {
           </span>
         )}
         <Button
-          className="!bg-[#029385] !text-white !border-transparent !rounded-[4.5px] !text-[12px] !font-[500] !leading-[14px] w-full !h-[25px] mt-auto"
+          className="!bg-[#F1AB16] !text-white !border-transparent !rounded-[4.5px] !text-[12px] !font-[500] !leading-[14px] w-full !h-[25px] mt-auto"
           onClick={() => router.push(`/activities/view-activity?id=${card.id}`)}
         >
           View Activity

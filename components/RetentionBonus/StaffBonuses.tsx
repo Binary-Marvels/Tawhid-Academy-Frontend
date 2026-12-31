@@ -116,7 +116,7 @@ function StaffBonuses({ onViewTeacher }: { onViewTeacher: (teacherId: number) =>
       render: (_, r) => (
         <button
           type="button"
-          className="bg-transparent border-0 p-0 text-left text-[#0E8C7B] font-semibold cursor-pointer hover:underline"
+          className="bg-transparent border-0 p-0 text-left text-[#F1AB16] font-semibold cursor-pointer hover:underline"
           onClick={() => onViewTeacher(r.teacherId)}
         >
           {fullName(r.Teacher)}
@@ -173,7 +173,7 @@ function StaffBonuses({ onViewTeacher }: { onViewTeacher: (teacherId: number) =>
                 size="small"
                 danger={a === 'REJECT'}
                 type={a === 'APPROVE' || a === 'PAY' ? 'primary' : 'default'}
-                className={a === 'APPROVE' || a === 'PAY' ? '!bg-[#0E8C7B]' : ''}
+                className={a === 'APPROVE' || a === 'PAY' ? '!bg-[#F1AB16]' : ''}
                 onClick={() => openAction(a, [r.id])}
               >
                 {ACTION_LABEL[a]}
@@ -199,7 +199,7 @@ function StaffBonuses({ onViewTeacher }: { onViewTeacher: (teacherId: number) =>
               key={s}
               onClick={() => { setStatus(s); setPage(1); setSelected([]); }}
               className={`text-left bg-white rounded-[12px] border px-[18px] py-[16px] cursor-pointer ${
-                status === s ? 'border-[#0E8C7B]' : 'border-[#E3EAE8]'
+                status === s ? 'border-[#F1AB16]' : 'border-[#E3EAE8]'
               } border-solid`}
             >
               <p className="text-[13px] text-[#4A5A57] mb-[8px]">{STATUS_META[s].label}</p>
@@ -269,7 +269,7 @@ function StaffBonuses({ onViewTeacher }: { onViewTeacher: (teacherId: number) =>
         okButtonProps={{
           danger: dialog?.action === 'REJECT',
           disabled: (dialog?.action === 'HOLD' || dialog?.action === 'REJECT') && !note.trim(),
-          className: dialog?.action === 'REJECT' ? '' : '!bg-[#0E8C7B]',
+          className: dialog?.action === 'REJECT' ? '' : '!bg-[#F1AB16]',
         }}
         title={dialog ? `${ACTION_LABEL[dialog.action]} ${dialog.ids.length} bonus${dialog.ids.length === 1 ? '' : 'es'}` : ''}
         centered

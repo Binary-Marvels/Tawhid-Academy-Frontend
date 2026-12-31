@@ -228,8 +228,8 @@ function ReferralInformationForm() {
               style={{
                 height: 40,
                 borderRadius: 5,
-                background: '#029385',
-                borderColor: '#029385',
+                background: '#F1AB16',
+                borderColor: '#F1AB16',
               }}
             >
               Submit Referral

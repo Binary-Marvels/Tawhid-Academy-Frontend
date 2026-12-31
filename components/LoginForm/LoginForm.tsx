@@ -137,7 +137,7 @@ function LoginForm() {
               size="large"
               className="!h-12 !rounded-full !border-0 !text-white !font-semibold !text-[16px]"
               style={{
-                background: 'linear-gradient(90deg, #01A49E 0%, #00C2A8 100%)',
+                background: 'linear-gradient(90deg, #F1AB16 0%, #F1AB16 100%)',
               }}
             >
               Login

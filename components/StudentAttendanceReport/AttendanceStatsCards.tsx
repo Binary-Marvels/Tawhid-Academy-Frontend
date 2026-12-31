@@ -107,7 +107,7 @@ export default function AttendanceStatsCards({
     {
       label: 'Total Classes',
       value: data?.summary?.totalClasses ?? 0,
-      color: '#158972',
+      color: '#067460',
       icon: <CalendarOutlined />,
     },
     {

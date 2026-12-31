@@ -68,7 +68,7 @@ function TranslationTab({
               aria-checked={isActive}
               onClick={() => setTranslationLayout(option.value)}
               className={`w-full flex items-center justify-between gap-[12px] px-[12px] py-[10px] text-left rounded-[10px] cursor-pointer border-[1px] border-solid transition-colors ${
-                isActive ? 'border-[#008484] bg-[#F0F9F9]' : 'border-[#EBEEF0] bg-white hover:bg-[#F8F9FA]'
+                isActive ? 'border-[#F1AB16] bg-[#FEF8E9]' : 'border-[#EBEEF0] bg-white hover:bg-[#F8F9FA]'
               }`}
             >
               <span className="flex items-start gap-[10px]">
@@ -80,10 +80,10 @@ function TranslationTab({
               </span>
               <span
                 className={`shrink-0 w-[18px] h-[18px] flex items-center justify-center rounded-full border-[1.5px] border-solid ${
-                  isActive ? 'border-[#008484]' : 'border-[#C4C9CF]'
+                  isActive ? 'border-[#F1AB16]' : 'border-[#C4C9CF]'
                 }`}
               >
-                {isActive && <span className="w-[10px] h-[10px] rounded-full bg-[#008484]" />}
+                {isActive && <span className="w-[10px] h-[10px] rounded-full bg-[#F1AB16]" />}
               </span>
             </button>
           );

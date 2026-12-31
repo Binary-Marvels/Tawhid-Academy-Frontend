@@ -25,7 +25,7 @@ const [isModalVisible, setIsModalVisible] = useState(false);
         <Button
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
-          className="flex justify-center items-center text-[18px] font-[500] !text-primary_color  gap-x-[10px] hover:!text-white  hover:!bg-primary_color  border-2 border-solid  border-primary_color hover:!border-primary_color py-[20px] rounded-[21px] px-[20px] mobile:text-[15px] mobile:px-[12px] mobile:gap-x-[5px] mobile:py-[18px]"
+          className="flex justify-center items-center text-[18px] font-[500] !text-[#F1AB16]  gap-x-[10px] hover:!text-white  hover:!bg-primary_color  border-2 border-solid  border-primary_color hover:!border-primary_color py-[20px] rounded-[21px] px-[20px] mobile:text-[15px] mobile:px-[12px] mobile:gap-x-[5px] mobile:py-[18px]"
           onClick={showModal}
         >
           <Image

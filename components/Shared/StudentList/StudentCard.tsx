@@ -62,7 +62,7 @@ function StudentCard({ data }: { data: DataProps }) {
         <div className="flex justify-center items-center gap-2 h-full w-full">
           <Progress
             type="circle"
-            strokeColor="#029385"
+            strokeColor="#F1AB16"
             size={30}
             format={() => ''}
             percent={data?.progress}

@@ -113,7 +113,7 @@ function SettingsDrawer() {
                 aria-selected={isActive}
                 onClick={() => setActiveTab(tab)}
                 className={`flex-1 h-[59px] -mb-[2px] px-[8px] bg-transparent border-0 border-b-[2px] border-solid cursor-pointer text-[14px] leading-[19px] font-semibold transition-colors ${
-                  isActive ? 'border-[#008484] text-[#008484]' : 'border-transparent text-[#666666] hover:text-[#1E293B]'
+                  isActive ? 'border-[#F1AB16] text-[#F1AB16]' : 'border-transparent text-[#666666] hover:text-[#1E293B]'
                 }`}
               >
                 {tab}
@@ -140,7 +140,7 @@ function SettingsDrawer() {
           </Button>
           <Button
             onClick={onClose}
-            className="!h-[40px] !px-[14px] !rounded-[10px] !border-0 !shadow-none !bg-[#008484] hover:!bg-[#006f6f] !text-[16px] !font-semibold !text-white hover:!text-white"
+            className="!h-[40px] !px-[14px] !rounded-[10px] !border-0 !shadow-none !bg-[#F1AB16] hover:!bg-[#F1AB16] !text-[16px] !font-semibold !text-white hover:!text-white"
           >
             Done
           </Button>

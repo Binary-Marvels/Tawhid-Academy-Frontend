@@ -88,13 +88,13 @@ function Layout({ children }: { children: ReactNode }) {
             <ConfigProvider
               theme={{
                 token: {
-                  colorPrimary: '#029385',
-                  colorLink: '#029385',
+                  colorPrimary: '#F1AB16',
+                  colorLink: '#F1AB16',
                   borderRadius: 5,
                 },
                 components: {
                   Button: {
-                    colorPrimary: '#029385',
+                    colorPrimary: '#F1AB16',
                   },
                 },
               }}

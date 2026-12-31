@@ -102,9 +102,9 @@ function StudentDetailSection() {
               style={{
                 height: 40,
                 borderRadius: 5,
-                background: 'rgba(2, 147, 133, 0.05)',
-                borderColor: '#029385',
-                color: '#029385',
+                background: 'rgba(241, 171, 22, 0.05)',
+                borderColor: '#F1AB16',
+                color: '#F1AB16',
               }}
             >
               Add New Students

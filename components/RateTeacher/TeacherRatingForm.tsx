@@ -68,7 +68,7 @@ const nextReviewDate = (lastRatedAt: string | Date) => moment(lastRatedAt).add(1
 const QUESTION_ICONS: QuestionIcon[] = [
   {
     icon: <ReadOutlined />,
-    iconClass: 'bg-[#1589721A] text-[#029385]',
+    iconClass: 'bg-[#F1AB161A] text-[#F1AB16]',
   },
   {
     icon: <UserOutlined />,
@@ -396,7 +396,7 @@ function TeacherRatingForm({
             onClick={handleSubmit}
             loading={isSubmitting}
             disabled={!canSubmit}
-            className="min-w-[120px] !bg-[#137451] !text-white"
+            className="min-w-[120px] !bg-[#F1AB16] !text-white"
           >
             Submit Rating
           </Button>

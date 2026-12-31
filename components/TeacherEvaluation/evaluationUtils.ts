@@ -46,7 +46,7 @@ export const scoreColor = (score: number, max: number) => {
   const ratio = max ? score / max : 0;
   if (ratio < 0.5) return '#D92D20';
   if (ratio < 0.75) return '#DC8A00';
-  return '#029385';
+  return '#067460';
 };
 
 /** Amended after it was first saved (createdAt and updatedAt differ by a few ms on create). */

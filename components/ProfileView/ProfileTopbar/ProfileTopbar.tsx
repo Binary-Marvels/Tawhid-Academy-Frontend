@@ -75,16 +75,16 @@ function ProfileTopbar({
       okButtonProps: {
         type: 'primary',
         style: {
-          backgroundColor: '#0755ba',
-          color: '#ffffff',
+          backgroundColor: '#F1AB16',
+          color: '#FFFFFF',
         },
       },
 
       cancelButtonProps: {
         type: 'default',
         style: {
-          borderColor: '#0755ba',
-          color: '#0755ba',
+          borderColor: '#F1AB16',
+          color: '#F1AB16',
         },
       },
     });
@@ -103,7 +103,7 @@ function ProfileTopbar({
         <div className="flex justify-start items-center gap-x-[20px] ">
           <Button
             onClick={handleBack}
-            className="flex justify-center items-center w-[20px]  border-2 border-solid  border-primary_color hover:!border-primary_color cursor-pointer  text-primary_color  hover:!bg-primary_color hover:!text-white rounded-[5px]"
+            className="flex justify-center items-center w-[20px]  border-2 border-solid  border-primary_color hover:!border-primary_color cursor-pointer  text-[#F1AB16]  hover:!bg-primary_color hover:!text-white rounded-[5px]"
           >
             <ArrowLeftOutlined className="font-[700] text-[15px]" />
           </Button>
@@ -142,7 +142,7 @@ function ProfileTopbar({
               <Button
                 onMouseEnter={() => setIsHovered(true)}
                 onMouseLeave={() => setIsHovered(false)}
-                className="flex justify-center items-center text-[18px] font-[500] !text-primary_color gap-x-[10px] hover:!text-white hover:!bg-primary_color  border-2 border-solid border-primary_color hover:!border-primary_color py-[20px] rounded-[21px] px-[20px] mobile:text-[15px] mobile:px-[12px] mobile:gap-x-[5px] mobile:py-[18px]"
+                className="flex justify-center items-center text-[18px] font-[500] !text-[#F1AB16] gap-x-[10px] hover:!text-white hover:!bg-primary_color  border-2 border-solid border-primary_color hover:!border-primary_color py-[20px] rounded-[21px] px-[20px] mobile:text-[15px] mobile:px-[12px] mobile:gap-x-[5px] mobile:py-[18px]"
                 onClick={() => router.push(
                     `/edit-profile?userId=${userId}&userRole=${userRole}&userName=${username}`,
                   )}

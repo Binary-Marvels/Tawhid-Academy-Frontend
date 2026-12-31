@@ -107,13 +107,13 @@ function TranslationDrawer({
                   <Checkbox
                     key={option.id}
                     value={option.id}
-                    className="!m-0 !flex !w-full !items-center !py-[6px] [&_.ant-checkbox+span]:!pl-[10px] [&_.ant-checkbox+span]:!text-[15px] [&_.ant-checkbox+span]:!leading-[20px] [&_.ant-checkbox+span]:!text-[#1E293B] [&_.ant-checkbox-inner]:!rounded-[4px] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!border-[#008484] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!bg-[#008484]"
+                    className="!m-0 !flex !w-full !items-center !py-[6px] [&_.ant-checkbox+span]:!pl-[10px] [&_.ant-checkbox+span]:!text-[15px] [&_.ant-checkbox+span]:!leading-[20px] [&_.ant-checkbox+span]:!text-[#1E293B] [&_.ant-checkbox-inner]:!rounded-[4px] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!border-[#F1AB16] [&_.ant-checkbox-checked_.ant-checkbox-inner]:!bg-[#F1AB16]"
                   >
                     <span className="flex items-center gap-[6px]">
                       <span className="min-w-0 break-words">{option.name}</span>
                       {option.info && (
                         <Tooltip title={TRANSLATION_INFO_TEXT} placement="top" zIndex={2000}>
-                          <InfoCircleOutlined className="text-[12px] text-[#008484]" />
+                          <InfoCircleOutlined className="text-[12px] text-[#F1AB16]" />
                         </Tooltip>
                       )}
                     </span>
